@@ -1,8 +1,8 @@
 {
  "environment": {
-  "generated": "2026-11-30T03:29:03+00:00",
-  "proj_head": "8cf4fdea5298e6a6665468771794edb678a9c2a3",
-  "proj_date": "2026-11-24",
+  "generated": "2026-12-01T03:36:55+00:00",
+  "proj_head": "4c686b7e68b0743a75e118d17e2a2c689c05f69e",
+  "proj_date": "2026-11-30",
   "proj4rs_head": "d036e37c85ed06121cf6b4b98bb202ad2ca138e6",
   "proj4rs_date": "2026-11-16",
   "since": "180 days ago"
@@ -1042,7 +1042,13 @@
    "suite": [
     "ortho"
    ],
-   "proj_commits": []
+   "proj_commits": [
+    {
+     "sha": "778b2ebdc8c5f39eece36d577f9f1644ea454884",
+     "date": "2026-10-17",
+     "subject": "ortho: fix ellipsoidal inverse initial guess when alpha or k is set"
+    }
+   ]
   },
   {
    "name": "patterson",
