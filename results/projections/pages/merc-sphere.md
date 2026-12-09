@@ -24,6 +24,8 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | geographic: unsupported CRS semantics: PROJ geographic CRS definition uses unsupported PROJ parameter `+r`: custom ellipsoid parameters are not supported; use a supported +ellps value | | | | | | |
 | wbprojection | 0.3.3 | OFF 28.37 km | 28.37 km | [-180, 80] | 0.2 deg | [-180, 0] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | 0 |  | 0 |  |  |  |  |
+| projicio | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
+| projicio-wasm | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
 | geodesy | 0.15.0 | OFF 35.59 km | 35.59 km | [-180, -60] | 0.22 deg | [-180, -40] |  |  |  |
 | proj4js | 2.22.0 | exact | <1 nm | [-180, 80] | 1.4e-14 deg | [-180, -80] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | exact | 0 |  | 3.6e-15 deg | [-180, -20] |  |  |  |

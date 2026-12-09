@@ -72,11 +72,12 @@ def window(watch):
 
 def crs_card():
     # The CRS study is a fixed snapshot (2026-10-15, PROJ 9.9.0), so its numbers are too;
-    # terrio-crs was added to it on 2026-10-25 (0.1.0) and rerun at 0.2.0 on 2026-11-01, same oracle.
+    # terrio-crs was added to it on 2026-10-25 (0.1.0) and rerun at 0.2.0 on 2026-11-01,
+    # projicio added 2026-12-09 (0.2.1), same oracle.
     return card("crs-study.md", "CRS study",
                 "Which Rust crate can take a CRS and run the transformation: "
-                "93 fixtures, 13 columns, PROJ 9.9.0.",
-                "best pure Rust: **terrio-crs, 82 of 93** (85 with its wbprojection fallback)")
+                "93 fixtures, 14 columns, PROJ 9.9.0.",
+                "best pure Rust: **projicio, 86 of 93** (libproj through proj-sys: 88)")
 
 
 def approach_card():

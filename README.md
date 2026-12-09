@@ -13,7 +13,7 @@ the work is organised and what has been decided.
 
 **[Projections](results/projections/README.md)**
 
-9 engines on 54 projection setups, judged against PROJ 9.10.0, with a page and a map for each.
+11 engines on 54 projection setups, judged against PROJ 9.10.0, with a page and a map for each.
 
 proj4rs main: **38 of 40** exact
 
@@ -33,9 +33,9 @@ Recent PROJ commits by projection, and whether proj4rs has each one. 38 of 167 P
 
 **[CRS study](crs-study.md)**
 
-Which Rust crate can take a CRS and run the transformation: 93 fixtures, 13 columns, PROJ 9.9.0.
+Which Rust crate can take a CRS and run the transformation: 93 fixtures, 14 columns, PROJ 9.9.0.
 
-best pure Rust: **terrio-crs, 82 of 93** (85 with its wbprojection fallback)
+best pure Rust: **projicio, 86 of 93** (libproj through proj-sys: 88)
 
 </div>
 
@@ -53,11 +53,23 @@ proj4rs stays the model
 <!-- cards:end -->
 
 Engines in the projections suite: proj4rs (the crates.io release, main, and
-main as wasm), proj-core, wbprojection, terrio-crs (with its fallback), geodesy, proj4js and math.gl. To add
+main as wasm), proj-core, wbprojection, terrio-crs (with its fallback),
+projicio (native and as wasm), geodesy, proj4js and math.gl. To add
 one, see [engines/README.md](engines/README.md); to add a projection, see
 [suites/projections/README.md](suites/projections/README.md).
 
 ## Findings so far
+
+- **projicio, a Rust port of PROJ 9.9.0 announced in December 2026, was
+  added 2026-12-09** ([docs/projicio.md](docs/projicio.md)). Natively it is
+  exact on 53 of the 54 projection setups and close on the last (eqearth,
+  where every engine is close); as wasm, also close on wag4 at a pole, as
+  proj4rs-wasm is. It is exact on 86 of 93 CRS-study
+  fixtures, the same count as the libproj `proj` crate. Two differences
+  from PROJ 9.9.0: `+sweep=y` is lost when geos comes from a PROJ string
+  CRS (3.19 km), and from OGC:CRS84 it picks an ESRI NAD83 operation PROJ
+  does not list (0.815 m). Its wasm module is 9.0 MB (2.4 MB gzipped),
+  against 192 KB for proj4rs.
 
 As of 2026-10-21, 54 projection setups:
 

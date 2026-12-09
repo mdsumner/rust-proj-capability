@@ -53,12 +53,40 @@
 <circle cx="422.4" cy="253.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
 <circle cx="429.4" cy="250.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
 <rect x="504" y="220" width="240" height="180" fill="none" stroke="#ccc"/>
-<text x="510" y="233" font-size="11" fill="#333">geodesy: --</text>
-<text x="624.0" y="310.0" font-size="11" text-anchor="middle" fill="#999">not supported</text>
+<text x="510" y="233" font-size="11" fill="#333">projicio: exact</text>
+<path d="M587.2 379.2L577.9 333.2M646.8 386.0L652.0 338.9M547.6 307.5L577.9 333.2M577.1 251.9L599.7 254.7M599.7 254.7L639.9 255.2M639.9 255.2L670.4 253.0M670.4 253.0L677.4 250.0" fill="none" stroke="#6a8caf" stroke-width="0.8"/>
+<circle cx="587.2" cy="379.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="646.8" cy="386.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="547.6" cy="307.5" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="577.9" cy="333.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="652.0" cy="338.9" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="700.4" cy="316.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="577.1" cy="251.9" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="599.7" cy="254.7" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="639.9" cy="255.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="670.4" cy="253.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="677.4" cy="250.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
 <rect x="752" y="220" width="240" height="180" fill="none" stroke="#ccc"/>
-<text x="758" y="233" font-size="11" fill="#333">proj4js: --</text>
-<text x="872.0" y="310.0" font-size="11" text-anchor="middle" fill="#999">not supported</text>
+<text x="758" y="233" font-size="11" fill="#333">projicio-wasm: exact</text>
+<path d="M835.2 379.2L825.9 333.2M894.8 386.0L900.0 338.9M795.6 307.5L825.9 333.2M825.1 251.9L847.7 254.7M847.7 254.7L887.9 255.2M887.9 255.2L918.4 253.0M918.4 253.0L925.4 250.0" fill="none" stroke="#6a8caf" stroke-width="0.8"/>
+<circle cx="835.2" cy="379.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="894.8" cy="386.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="795.6" cy="307.5" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="825.9" cy="333.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="900.0" cy="338.9" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="948.4" cy="316.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="825.1" cy="251.9" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="847.7" cy="254.7" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="887.9" cy="255.2" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="918.4" cy="253.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
+<circle cx="925.4" cy="250.0" r="1.6" fill="none" stroke="#999" stroke-width="0.6"/>
 <rect x="8" y="408" width="240" height="180" fill="none" stroke="#ccc"/>
-<text x="14" y="421" font-size="11" fill="#333">math.gl: --</text>
+<text x="14" y="421" font-size="11" fill="#333">geodesy: --</text>
 <text x="128.0" y="498.0" font-size="11" text-anchor="middle" fill="#999">not supported</text>
+<rect x="256" y="408" width="240" height="180" fill="none" stroke="#ccc"/>
+<text x="262" y="421" font-size="11" fill="#333">proj4js: --</text>
+<text x="376.0" y="498.0" font-size="11" text-anchor="middle" fill="#999">not supported</text>
+<rect x="504" y="408" width="240" height="180" fill="none" stroke="#ccc"/>
+<text x="510" y="421" font-size="11" fill="#333">math.gl: --</text>
+<text x="624.0" y="498.0" font-size="11" text-anchor="middle" fill="#999">not supported</text>
 </svg>

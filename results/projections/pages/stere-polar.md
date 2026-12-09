@@ -23,7 +23,9 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj4rs-wasm | git d036e37 2026-11-16 | exact | <1 nm | [-130, -40] | 2.3e-14 deg | [-120, -40] |  |  |  |
 | proj-core | 0.12.0 | exact | <1 nm | [70, -40] | 1.1e-11 deg | [70, -50] |  |  |  |
 | wbprojection | 0.3.3 | exact | <1 nm | [-150, -40] | 1.1e-11 deg | [-40, -50] |  |  |  |
-| terrio-crs | 0.1.0 + fallback | gaps | 0 |  | 0 |  | 37 |  |  |
+| terrio-crs | 0.1.0 + fallback | gaps | 0 |  | 7.1e-15 deg | [-170, -50] | 37 |  |  |
+| projicio | 0.2.1 | exact | 0 |  | 7.1e-15 deg | [-170, -50] |  |  |  |
+| projicio-wasm | 0.2.1 | exact | 0 |  | 2.2e-14 deg | [-120, -40] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'stere' not found: stere ellps=WGS84 lat_0=-90 lat_ts=-71 | | | | | | |
 | proj4js | 2.22.0 | exact | <1 nm | [-160, -70] | 2.2e-14 deg | [-120, -40] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | exact | <1 nm | [-160, -70] | 2.2e-14 deg | [-120, -40] |  |  |  |

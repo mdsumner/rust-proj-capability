@@ -6,9 +6,11 @@
 //   node run.mjs -e math.gl -p ortho ../../suites/projections/reference.json
 //
 // Engines: proj4js (npm proj4), math.gl (@math.gl/projection, the deck.gl v10
-// path) and proj4rs-wasm (the proj4rs main branch built by
-// build-proj4rs-wasm.sh; skipped if proj4rs-pkg/ is missing). Nothing is
-// judged here: report/projections.py judges every engine with the same code.
+// path), proj4rs-wasm (the proj4rs main branch built by
+// build-proj4rs-wasm.sh; skipped if proj4rs-pkg/ is missing) and projicio-wasm
+// (projicio-core's pipeline built by build-projicio-wasm.sh; skipped if
+// projicio-pkg/ is missing). Nothing is judged here: report/projections.py
+// judges every engine with the same code.
 
 import fs from 'node:fs';
 import {createRequire} from 'node:module';
@@ -63,6 +65,22 @@ if (fs.existsSync(pkg)) {
         return out;
       };
       return {fwd: (lon, lat) => go(geo, prj, lon, lat), inv: (x, y) => go(prj, geo, x, y)};
+    }
+  });
+}
+
+const ppkg = path.join(here, 'projicio-pkg', 'projicio_pipeline_wasm.js');
+if (fs.existsSync(ppkg)) {
+  const P = require(ppkg);
+  const rev = fs.readFileSync(path.join(here, 'projicio-pkg', 'REV'), 'utf8').trim();
+  engines.push({
+    name: 'projicio-wasm',
+    version: rev,
+    prepare(p) {
+      // the bare PROJ string as a pipeline, as the native projicio engine and the oracle run it
+      const t = new P.Pipeline(`+proj=pipeline +step +proj=unitconvert +xy_in=deg +xy_out=rad +step ${p.proj}`);
+      const ok = (v) => (v.length === 2 ? [v[0], v[1]] : null);
+      return {fwd: (lon, lat) => ok(t.fwd(lon, lat)), inv: (x, y) => ok(t.inv(x, y))};
     }
   });
 }

@@ -11,6 +11,7 @@ pub static REGISTRY: &[Engine] = &[
     Engine { name: "wbprojection", version: "0.3.3", prepare: wb::prepare },
     Engine { name: "geodesy", version: "0.15.0", prepare: geodesy_ad::prepare },
     Engine { name: "terrio-crs", version: "0.1.0 + fallback", prepare: terrio_ad::prepare },
+    Engine { name: "projicio", version: "0.2.1", prepare: projicio_ad::prepare },
 ];
 
 /// proj4rs works in radians on the geographic side.
@@ -164,6 +165,37 @@ mod terrio_ad {
         }
         fn inv(&self, x: f64, y: f64) -> Option<[f64; 2]> {
             self.inv.transform(x, y).ok().map(|(x, y)| [x, y])
+        }
+    }
+}
+
+/// projicio-core runs the bare PROJ string as a pipeline, as the oracle runs
+/// it through pyproj's Transformer.from_pipeline: no CRS interpretation, no
+/// datum step, no axis swap.
+mod projicio_ad {
+    use super::*;
+    use projicio_core::operation_factory::ProjPipeline;
+
+    struct T {
+        p: ProjPipeline,
+    }
+
+    pub fn prepare(p: &Projection) -> Result<Box<dyn Prepared>, String> {
+        let text = format!("+proj=pipeline +step +proj=unitconvert +xy_in=deg +xy_out=rad +step {}", p.proj);
+        let p = ProjPipeline::new(&text).map_err(|e| e.to_string())?;
+        Ok(Box::new(T { p }))
+    }
+
+    fn finite(v: [f64; 4]) -> Option<[f64; 2]> {
+        (v[0].is_finite() && v[1].is_finite()).then_some([v[0], v[1]])
+    }
+
+    impl Prepared for T {
+        fn fwd(&self, lon: f64, lat: f64) -> Option<[f64; 2]> {
+            self.p.forward([lon, lat, 0.0, 0.0]).ok().and_then(finite)
+        }
+        fn inv(&self, x: f64, y: f64) -> Option<[f64; 2]> {
+            self.p.inverse([x, y, 0.0, 0.0]).ok().and_then(finite)
         }
     }
 }

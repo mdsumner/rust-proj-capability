@@ -18,12 +18,14 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 
 | engine | version | verdict | forward, worst | at lon, lat | inverse, worst | at lon, lat | no forward | no inverse | answers where PROJ refuses |
 |---|---|---|---|---|---|---|---|---|---|
-| proj4rs | 0.2.1 | exact | <1 nm | [0, 40] | 1.1e-13 deg | [-30, -60] |  |  |  |
-| proj4rs-main | git main | exact | <1 nm | [-10, -60] | 1.8e-13 deg | [-20, -60] |  |  |  |
+| proj4rs | 0.2.1 | exact | <1 nm | [0, 40] | 1.3e-13 deg | [-40, -50] |  |  |  |
+| proj4rs-main | git main | exact | <1 nm | [-10, -60] | 9.2e-14 deg | [10, -60] |  |  |  |
 | proj4rs-wasm | git d036e37 2026-11-16 | exact | <1 nm | [-10, -60] | 9.2e-14 deg | [10, -60] |  |  |  |
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: leac | | | | | | |
 | wbprojection | 0.3.3 | -- | unsupported projection: PROJ +proj=leac is not supported by wbprojection | | | | | | |
 | terrio-crs | 0.1.0 + fallback | -- | coordinate reference system: unsupported projection: PROJ +proj=leac is not supported by wbprojection | | | | | | |
+| projicio | 0.2.1 | exact | <1 nm | [-10, -60] | 5.7e-14 deg | [-40, -50] |  |  |  |
+| projicio-wasm | 0.2.1 | exact | <1 nm | [-10, -60] | 5.7e-14 deg | [-40, -50] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'leac' not found: leac ellps=WGS84 lat_1=-20 lon_0=20 | | | | | | |
 | proj4js | 2.22.0 | -- | Could not get projection name from: +proj=leac +ellps=WGS84 +lat_1=-20 +lon_0=20 | | | | | | |
 | math.gl | 5.0.0-alpha.18 | -- | Projection plugin is not registered: leac | | | | | | |

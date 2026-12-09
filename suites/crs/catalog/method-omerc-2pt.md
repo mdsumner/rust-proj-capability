@@ -61,6 +61,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | OFF | 1.965e+04 km | 1.123e+04 km | -14801815.890, -2738206.968 |  |  |
 | terrio-crs | -- |  |  |  | dst: coordinate reference system: omerc: two-point form is not supported |  |
 | terrio-crs+fallback | -- |  |  |  | dst: coordinate reference system: omerc: two-point form is not supported |  |
+| projicio | exact | 0 mm | 0 mm | 4687059.434, -5279802.363 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

@@ -38,6 +38,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | refuse |  |  |  | dst: unsupported projection: PROJ +proj=nosuchproj is not supported by wbprojection |  |
 | terrio-crs | refuse |  |  |  | dst: coordinate reference system: unsupported projection: +proj=nosuchproj; enable the wbprojection-fallback feature |  |
 | terrio-crs+fallback | refuse |  |  |  | dst: coordinate reference system: unsupported projection: PROJ +proj=nosuchproj is not supported by wbprojection |  |
+| projicio | refuse |  |  |  | Unknown projection (InvalidOpIllegalArgValue) |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 
