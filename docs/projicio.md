@@ -93,12 +93,36 @@ compare it with PROJ 9.9.0's `projinfo`, `cs2cs` and `cct` over the whole
 registry. The ten that need neither grids nor GDAL were rerun here, with
 `PROJ_NETWORK=OFF` and no grids installed:
 
-PROOFS_TABLE
+| proof | reference | result here |
+|---|---|---|
+| `registry` | proj.db | pass |
+| `epsg-methods` | `cs2cs` | pass: 5,396 projected CRSs within 1 mm |
+| `proj-strings` | `projinfo -o PROJ` | pass: 2,946 operation, 5,417 conversion and 2,453 candidate strings byte for byte, or refused by both |
+| `wkt` | `projinfo` | pass: 7,468 current and 536 deprecated CRSs, every dialect byte for byte |
+| `projjson` | `projinfo` | pass: 7,095 CRSs byte for byte |
+| `normalize-visualization` | `projinfo --normalize-axis-order` | pass: 11,494 CRSs byte for byte, 3,897 with axes switched |
+| `datum-transformations` | `cct` | pass: 1,494 operations within 1 mm |
+| `identify` | `projinfo --identify` | pass: 22,988 current and 1,426 deprecated inputs over 8,004 CRSs |
+| `authority-factory` | `projinfo` | pass: 19,285 objects byte for byte |
+| `stripped-ids` | projicio by code | pass: 5,416 projected CRSs |
+
+Each script counts the cases in projicio's `deliberate_differences.tsv`
+(96 lines) as passing; that list was not reviewed here.
 
 The other eight need the proj-data grids, proj-datumgrid-1.8 or GDAL 3.12
 built against PROJ 9.9.0, and were not rerun.
 
-AGREEMENT_PARA
+projicio's [`tools/proj-agreement`](https://github.com/GeoLang/projicio/tree/main/tools/proj-agreement)
+comparison with `cs2cs` (WGS 84 to every current EPSG CRS, and every
+current EPSG operation, five points inside each area of use) was also
+rerun with no grids installed: 10,411 of 10,411 cases within 1 cm or refused
+by both (81 refused by both), the same as the announcement. Three more
+cases are left out as known PROJ defects (`known_divergences.tsv`, ETRS89-DNK).
+In its older sub-score from EPSG:4326, two cases are over 1 cm (Parametry
+Zemli 1990.02, 2.47 m, and ETRS89-DNK, 0.62 m) and 21 are refused by
+projicio. The refusals include EPSG method 9826 (Lambert Conic Conformal,
+West Orientated), which PROJ 9.9.0 refuses too (`cs2cs EPSG:4326 EPSG:2299`:
+"No inverse operation").
 
 ## WebAssembly
 
