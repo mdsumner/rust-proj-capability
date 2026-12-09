@@ -61,6 +61,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | -- |  |  |  | dst: unsupported projection: PROJ +proj=tpers is not supported by wbprojection |  |
 | terrio-crs | exact | 0 mm | 0 mm | 107928.491127, 323680.076588 |  |  |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 107928.491127, 323680.076588 |  |  |
+| projicio | exact | 0 mm | 0 mm | 107928.491127, 323680.076588 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

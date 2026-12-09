@@ -73,6 +73,13 @@ stere-polar and ups, where terrio-crs has gaps. The decision stands:
 proj4rs follows PROJ file by file and takes contributions, and terrio-crs is
 followed as a second reference in both suites.
 
+2026-12-09: the same signal, by a wider margin. projicio 0.2.1, a port of
+PROJ 9.9.0 with the CRS layer, operation search and grids, is exact on 53
+of 54 setups (close on the 54th) and on 86 of 93 CRS-study fixtures, and
+has every PROJ projection. Its wasm module is 9.0 MB against 192 KB for
+proj4rs. The measurements are in [projicio.md](projicio.md). The decision
+above has not been revisited yet.
+
 ## What is where
 
 | | page |
@@ -84,4 +91,5 @@ followed as a second reference in both suites.
 | PROJ commits by projection, ported or not | [PROJ watch](../results/tracker/README.md) |
 | every engine, and how to add one | [engines/README.md](../engines/README.md) |
 | the 2026-10-15 CRS study (resolve and execute, Rust crates, PROJ 9.9.0) | [CRS study](../crs-study.md) |
+| projicio (port of PROJ 9.9.0): checks, wasm size, differences | [projicio.md](projicio.md) |
 | how the site is built | [PUBLISHING.md](../PUBLISHING.md) |

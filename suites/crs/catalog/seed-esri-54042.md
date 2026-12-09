@@ -63,6 +63,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | -- |  |  |  | dst: unsupported projection: EPSG:54042 is not in the built-in registry. See epsg::known_epsg_codes() for supported codes, or construct a ProjectionParams manually. |  |
 | terrio-crs | exact | 0 mm | 0 mm | 11522560.431, -5302625.886 |  |  |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 11522560.431, -5302625.886 |  |  |
+| projicio | exact | 0 mm | 0 mm | 11522560.431, -5302625.886 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

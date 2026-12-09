@@ -61,6 +61,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | OFF | 679.7 km | 1,032 km | 12658167.330, -3808830.211 |  |  |
 | terrio-crs | exact | 0 mm | 0 mm | 12664073.709, -4488495.335 |  |  |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 12664073.709, -4488495.335 |  |  |
+| projicio | exact | 0 mm | 0 mm | 12664073.709, -4488495.335 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

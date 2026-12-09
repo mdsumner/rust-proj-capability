@@ -56,6 +56,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | refuse |  |  |  | coordinate out of bounds: point is on the far side of the globe |  |
 | terrio-crs | refuse |  |  |  | coordinate reference system: cannot transform (-33, 42) |  |
 | terrio-crs+fallback | refuse |  |  |  | coordinate reference system: cannot transform (-33, 42) |  |
+| projicio | refuse |  |  |  | coordinate outside the projection domain (CoordTransfmOutsideProjectionDomain) |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

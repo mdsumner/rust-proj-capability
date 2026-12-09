@@ -18,12 +18,14 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 
 | engine | version | verdict | forward, worst | at lon, lat | inverse, worst | at lon, lat | no forward | no inverse | answers where PROJ refuses |
 |---|---|---|---|---|---|---|---|---|---|
-| proj4rs | 0.2.1 | exact | <1 nm | [200, 69] | 2.4e-11 deg | [155, -81] |  |  |  |
-| proj4rs-main | git main | exact | <1 nm | [200, 69] | 2.4e-11 deg | [155, -81] |  |  |  |
+| proj4rs | 0.2.1 | exact | <1 nm | [200, -36] | 2.4e-11 deg | [155, -81] |  |  |  |
+| proj4rs-main | git main | exact | <1 nm | [200, -36] | 2.4e-11 deg | [155, -81] |  |  |  |
 | proj4rs-wasm | git d036e37 2026-11-16 | exact | <1 nm | [200, -36] | 2.4e-11 deg | [155, -81] |  |  |  |
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: geos | | | | | | |
 | wbprojection | 0.3.3 | OFF 4,459 km | 4,459 km | [65, -51] | 32 deg | [140, -6] |  | 106 | 49 |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [95, 9] | 1.8e-10 deg | [155, -81] |  |  |  |
+| projicio | 0.2.1 | exact | <1 nm | [125, 39] | 2.4e-11 deg | [155, -81] |  |  |  |
+| projicio-wasm | 0.2.1 | exact | <1 nm | [185, -36] | 2.4e-11 deg | [155, -81] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'geos' not found: geos h=35785831 lon_0=140.7 ellps=WGS84 | | | | | | |
 | proj4js | 2.22.0 | exact | <1 nm | [155, -66] | 2.4e-11 deg | [155, -81] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | exact | <1 nm | [155, -66] | 2.4e-11 deg | [155, -81] |  |  |  |

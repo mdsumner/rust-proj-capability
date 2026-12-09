@@ -24,6 +24,8 @@
   "proj-core",
   "wbprojection",
   "terrio-crs",
+  "projicio",
+  "projicio-wasm",
   "geodesy",
   "proj4js",
   "math.gl"
@@ -588,6 +590,42 @@
   },
   {
    "projection": "merc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.552713678800501e-15,
+   "inv_worst_at": [
+    -180,
+    -20
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "merc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -180,
+    -40
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "merc",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
@@ -755,6 +793,45 @@
   },
   {
    "projection": "webmerc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -180,
+    -40
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "webmerc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -180,
+    -40
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -180,
+    -40
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "webmerc",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
@@ -796,10 +873,10 @@
    "engine_version": "0.2.1",
    "supported": true,
    "points": 119,
-   "fwd_max_m": 9.604264050722122e-10,
+   "fwd_max_m": 1.041250292910165e-09,
    "fwd_worst_at": [
-    137,
-    -80
+    127,
+    -20
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -817,10 +894,10 @@
    "engine_version": "git main",
    "supported": true,
    "points": 119,
-   "fwd_max_m": 9.604264050722122e-10,
+   "fwd_max_m": 1.041250292910165e-09,
    "fwd_worst_at": [
-    137,
-    -80
+    127,
+    -20
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -861,8 +938,8 @@
    "points": 119,
    "fwd_max_m": 4.656612873077393e-10,
    "fwd_worst_at": [
-    117,
-    -50
+    167,
+    -60
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -918,11 +995,53 @@
   },
   {
    "projection": "tmerc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 119,
+   "fwd_max_m": 4.656612873077393e-10,
+   "fwd_worst_at": [
+    117,
+    -50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.552713678800501e-15,
+   "inv_worst_at": [
+    117,
+    -20
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tmerc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 119,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    127,
+    -50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    117,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tmerc",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
    "points": 119,
-   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_max_m": 1.863554421996479e-09,
    "fwd_worst_at": [
     137,
     -80
@@ -985,10 +1104,10 @@
    "engine_version": "0.2.1",
    "supported": true,
    "points": 119,
-   "fwd_max_m": 9.604264050722122e-10,
+   "fwd_max_m": 1.041250292910165e-09,
    "fwd_worst_at": [
-    137,
-    -80
+    127,
+    -20
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -1006,10 +1125,10 @@
    "engine_version": "git main",
    "supported": true,
    "points": 119,
-   "fwd_max_m": 9.604264050722122e-10,
+   "fwd_max_m": 1.041250292910165e-09,
    "fwd_worst_at": [
-    137,
-    -80
+    127,
+    -20
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -1081,6 +1200,48 @@
   },
   {
    "projection": "etmerc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 119,
+   "fwd_max_m": 4.656612873077393e-10,
+   "fwd_worst_at": [
+    117,
+    -50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.552713678800501e-15,
+   "inv_worst_at": [
+    117,
+    -20
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "etmerc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 119,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    127,
+    -50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    117,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "etmerc",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -1135,10 +1296,10 @@
    "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
-   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_max_m": 1.0477378964424133e-09,
    "fwd_worst_at": [
-    152,
-    0
+    142,
+    -25
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -1156,10 +1317,10 @@
    "engine_version": "git main",
    "supported": true,
    "points": 91,
-   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_max_m": 1.0477378964424133e-09,
    "fwd_worst_at": [
-    152,
-    0
+    142,
+    -25
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -1257,6 +1418,48 @@
   },
   {
    "projection": "utm",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 4.656612873077393e-10,
+   "fwd_worst_at": [
+    132,
+    -10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    142,
+    -40
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "utm",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    147,
+    -35
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    142,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "utm",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
@@ -1333,7 +1536,7 @@
    "fwd_extra": 0,
    "inv_max_deg": 1.1304734925943194e-11,
    "inv_worst_at": [
-    -130,
+    -140,
     50
    ],
    "inv_missing": 0,
@@ -1354,7 +1557,7 @@
    "fwd_extra": 0,
    "inv_max_deg": 1.1304734925943194e-11,
    "inv_worst_at": [
-    -130,
+    -140,
     50
    ],
    "inv_missing": 0,
@@ -1423,10 +1626,52 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_max_deg": 1.7763568394002505e-14,
    "inv_worst_at": [
-    -140,
-    60
+    -110,
+    10
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "lcc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 70,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -90,
+    10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.7763568394002505e-14,
+   "inv_worst_at": [
+    -110,
+    10
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "lcc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 70,
+   "fwd_max_m": 2.9451005721170265e-09,
+   "fwd_worst_at": [
+    -50,
+    10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.7989919800922053e-14,
+   "inv_worst_at": [
+    -60,
+    10
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -1528,10 +1773,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_max_deg": 2.842170943040401e-14,
    "inv_worst_at": [
-    -60,
-    50
+    -110,
+    60
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -1609,6 +1854,48 @@
   },
   {
    "projection": "aea",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 70,
+   "fwd_max_m": 2.9451005721170265e-09,
+   "fwd_worst_at": [
+    -140,
+    60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -110,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aea",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 70,
+   "fwd_max_m": 2.9451005721170265e-09,
+   "fwd_worst_at": [
+    -140,
+    60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -110,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aea",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -1664,10 +1951,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.1368683772161603e-13,
+   "inv_max_deg": 1.2789769243681803e-13,
    "inv_worst_at": [
-    -30,
-    -60
+    -40,
+    -50
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -1685,9 +1972,9 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.7763568394002505e-13,
+   "inv_max_deg": 9.237055564881302e-14,
    "inv_worst_at": [
-    -20,
+    10,
     -60
    ],
    "inv_missing": 0,
@@ -1737,6 +2024,48 @@
    "supported": false,
    "verdict": "unsupported",
    "error": "coordinate reference system: unsupported projection: PROJ +proj=leac is not supported by wbprojection"
+  },
+  {
+   "projection": "leac",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 143,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -10,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.684341886080802e-14,
+   "inv_worst_at": [
+    -40,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "leac",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 143,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -10,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.684341886080802e-14,
+   "inv_worst_at": [
+    -40,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
   },
   {
    "projection": "leac",
@@ -1877,10 +2206,49 @@
    "fwd_worst_at": null,
    "fwd_missing": 37,
    "fwd_extra": 0,
-   "inv_max_deg": 0.0,
-   "inv_worst_at": null,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -170,
+    -50
+   ],
    "inv_missing": 0,
    "verdict": "gaps"
+  },
+  {
+   "projection": "stere-polar",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 222,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -170,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "stere-polar",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 222,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.17722925731033e-14,
+   "inv_worst_at": [
+    -120,
+    -40
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
   },
   {
    "projection": "stere-polar",
@@ -1945,10 +2313,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 7.105427357601002e-15,
+   "inv_max_deg": 2.842170943040401e-14,
    "inv_worst_at": [
-    117,
-    -55
+    137,
+    -75
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -1966,10 +2334,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 2.5757174171303632e-14,
+   "inv_max_deg": 2.842170943040401e-14,
    "inv_worst_at": [
-    127,
-    -5
+    137,
+    -65
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -2047,6 +2415,48 @@
   },
   {
    "projection": "stere-oblique",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 72,
+   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_worst_at": [
+    127,
+    -75
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    137,
+    -75
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "stere-oblique",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 72,
+   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_worst_at": [
+    127,
+    -75
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.721426216927845e-14,
+   "inv_worst_at": [
+    187,
+    -65
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "stere-oblique",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -2110,8 +2520,8 @@
    "fwd_extra": 0,
    "inv_max_deg": 7.105427357601002e-15,
    "inv_worst_at": [
-    110,
-    60
+    -140,
+    50
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -2131,8 +2541,8 @@
    "fwd_extra": 0,
    "inv_max_deg": 7.105427357601002e-15,
    "inv_worst_at": [
-    110,
-    60
+    -140,
+    50
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -2199,11 +2609,47 @@
    "fwd_extra": 0,
    "inv_max_deg": 7.105427357601002e-15,
    "inv_worst_at": [
-    110,
-    60
+    -140,
+    50
    ],
    "inv_missing": 0,
    "verdict": "gaps"
+  },
+  {
+   "projection": "ups",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 185,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -140,
+    50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "ups",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 185,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.421085471520258e-14,
+   "inv_worst_at": [
+    120,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
   },
   {
    "projection": "ups",
@@ -2338,6 +2784,48 @@
    "inv_worst_at": [
     -10,
     50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "sterea",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 42,
+   "fwd_max_m": 6.99097997827008e-10,
+   "fwd_worst_at": [
+    0,
+    65
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    0,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "sterea",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 42,
+   "fwd_max_m": 6.99097997827008e-10,
+   "fwd_worst_at": [
+    0,
+    65
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    0,
+    60
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -2498,6 +2986,48 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 3.552713678800501e-14,
+   "inv_worst_at": [
+    5,
+    50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "somerc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 48,
+   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_worst_at": [
+    10,
+    45
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.552713678800501e-14,
+   "inv_worst_at": [
+    5,
+    50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "somerc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 48,
+   "fwd_max_m": 4.448223201218713e-09,
+   "fwd_worst_at": [
+    0,
+    35
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.263256414560601e-14,
    "inv_worst_at": [
     5,
     50
@@ -2683,6 +3213,48 @@
   },
   {
    "projection": "laea",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 135,
+   "fwd_max_m": 9.599853366654507e-10,
+   "fwd_worst_at": [
+    -50,
+    50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.263256414560601e-14,
+   "inv_worst_at": [
+    -50,
+    80
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "laea",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 135,
+   "fwd_max_m": 9.599853366654507e-10,
+   "fwd_worst_at": [
+    -50,
+    50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.291728651852862e-14,
+   "inv_worst_at": [
+    60,
+    80
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "laea",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
@@ -2772,10 +3344,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.7763568394002505e-14,
+   "inv_max_deg": 1.4210854715202004e-14,
    "inv_worst_at": [
-    -160,
-    -30
+    -120,
+    -60
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -2860,6 +3432,42 @@
    "inv_worst_at": [
     -180,
     -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "laea-polar",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 259,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -120,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "laea-polar",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 259,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.4613922385709617e-14,
+   "inv_worst_at": [
+    -120,
+    -30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -3036,6 +3644,39 @@
   },
   {
    "projection": "moll",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "moll",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -150,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "moll",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -3190,6 +3831,42 @@
   },
   {
    "projection": "wag4",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wag4",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.537736420066722e-07,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "close"
+  },
+  {
+   "projection": "wag4",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -3306,6 +3983,39 @@
   },
   {
    "projection": "wag5",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wag5",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wag5",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -3334,10 +4044,10 @@
    "engine_version": "0.2.1",
    "supported": true,
    "points": 156,
-   "fwd_max_m": 1.9199706733309015e-09,
+   "fwd_max_m": 2.3744159907068985e-09,
    "fwd_worst_at": [
     200,
-    69
+    -36
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -3355,10 +4065,10 @@
    "engine_version": "git main",
    "supported": true,
    "points": 156,
-   "fwd_max_m": 1.9199706733309015e-09,
+   "fwd_max_m": 2.3744159907068985e-09,
    "fwd_worst_at": [
     200,
-    69
+    -36
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
@@ -3434,6 +4144,48 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 1.79655543182257e-10,
+   "inv_worst_at": [
+    155,
+    -81
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "geos",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 156,
+   "fwd_max_m": 1.416253515122975e-09,
+   "fwd_worst_at": [
+    125,
+    39
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.3600443522910333e-11,
+   "inv_worst_at": [
+    155,
+    -81
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "geos",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 156,
+   "fwd_max_m": 1.6789656483866224e-09,
+   "fwd_worst_at": [
+    185,
+    -36
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.3600443522910333e-11,
    "inv_worst_at": [
     155,
     -81
@@ -3602,6 +4354,36 @@
   },
   {
    "projection": "eqc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqc",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -3656,16 +4438,16 @@
    "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
-   "fwd_max_m": 5.015325552909173e-09,
+   "fwd_max_m": 3.951267047896315e-09,
    "fwd_worst_at": [
-    -60,
-    -30
+    -150,
+    30
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 2.842170943040401e-14,
+   "inv_max_deg": 5.684341886080803e-14,
    "inv_worst_at": [
-    -60,
+    -90,
     60
    ],
    "inv_missing": 0,
@@ -3677,14 +4459,17 @@
    "engine_version": "git main",
    "supported": true,
    "points": 91,
-   "fwd_max_m": 0.0,
-   "fwd_worst_at": null,
+   "fwd_max_m": 3.951267047896315e-09,
+   "fwd_worst_at": [
+    -150,
+    30
+   ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 9.06878629311443e-15,
+   "inv_max_deg": 5.684341886080803e-14,
    "inv_worst_at": [
-    30,
-    0
+    -90,
+    60
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -3756,6 +4541,48 @@
    "inv_worst_at": [
     30,
     0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.951267047896315e-09,
+   "fwd_worst_at": [
+    -150,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.684341886080803e-14,
+   "inv_worst_at": [
+    -90,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 4.190951585769653e-09,
+   "fwd_worst_at": [
+    60,
+    -30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 9.8519767447144e-14,
+   "inv_worst_at": [
+    -60,
+    30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -3841,8 +4668,11 @@
    "fwd_worst_at": null,
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 0.0,
-   "inv_worst_at": null,
+   "inv_max_deg": 1.2807960077511489e-14,
+   "inv_worst_at": [
+    -105,
+    0
+   ],
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -3903,8 +4733,53 @@
    "fwd_worst_at": null,
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 0.0,
-   "inv_worst_at": null,
+   "inv_max_deg": 1.2807960077511489e-14,
+   "inv_worst_at": [
+    -105,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd-polar",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 175,
+   "fwd_max_m": 2.634178031930877e-09,
+   "fwd_worst_at": [
+    -105,
+    0
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.2807960077511489e-14,
+   "inv_worst_at": [
+    -105,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd-polar",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 175,
+   "fwd_max_m": 2.634178031930877e-09,
+   "fwd_worst_at": [
+    -105,
+    0
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.7453263166110793e-14,
+   "inv_worst_at": [
+    -120,
+    15
+   ],
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -4064,6 +4939,48 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    11,
+    44
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "krovak",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.7596147974466938e-08,
+   "fwd_worst_at": [
+    7,
+    56
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    11,
+    44
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "krovak",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.792427395722226e-08,
+   "fwd_worst_at": [
+    7,
+    56
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.684341886080802e-14,
    "inv_worst_at": [
     11,
     44
@@ -4236,6 +5153,45 @@
   },
   {
    "projection": "mill",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.725290298461914e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "mill",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.725290298461914e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -180,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "mill",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -4384,6 +5340,36 @@
   },
   {
    "projection": "cea",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "cea",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "cea",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -4519,6 +5505,48 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 4.0537634251127537e-13,
+   "inv_worst_at": [
+    -40,
+    80
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "poly",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 108,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -50,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.0537634251127537e-13,
+   "inv_worst_at": [
+    -40,
+    80
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "poly",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 108,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -50,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.012999563200109e-13,
    "inv_worst_at": [
     -40,
     80
@@ -4673,6 +5701,48 @@
   },
   {
    "projection": "ortho",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -60,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.677343172524128e-13,
+   "inv_worst_at": [
+    90,
+    30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "ortho",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -60,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.154929035638739e-13,
+   "inv_worst_at": [
+    90,
+    30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "ortho",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -4817,6 +5887,42 @@
   },
   {
    "projection": "gnom",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 259,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -170,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "gnom",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 259,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.461392238570962e-14,
+   "inv_worst_at": [
+    -120,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "gnom",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -4930,6 +6036,36 @@
    "projection": "sinu",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "sinu",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "sinu",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
    "fwd_max_m": 0.0,
@@ -5090,6 +6226,48 @@
   },
   {
    "projection": "omerc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 2.0439096104911806e-09,
+   "fwd_worst_at": [
+    105,
+    10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.220446049250313e-14,
+   "inv_worst_at": [
+    103,
+    4
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "omerc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 2.153683453798294e-09,
+   "fwd_worst_at": [
+    105,
+    10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.220446049250313e-14,
+   "inv_worst_at": [
+    103,
+    4
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "omerc",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
@@ -5166,10 +6344,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.1454312034126547e-13,
+   "inv_max_deg": 7.443507469626043e-13,
    "inv_worst_at": [
-    150,
-    0
+    90,
+    -30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -5224,10 +6402,52 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.1596285254173066e-13,
+   "inv_max_deg": 7.443507469626043e-13,
    "inv_worst_at": [
-    150,
-    0
+    90,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tpers",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 2.8157109912596232e-09,
+   "fwd_worst_at": [
+    90,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.461713717489751e-13,
+   "inv_worst_at": [
+    90,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tpers",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 2.8157109912596232e-09,
+   "fwd_worst_at": [
+    90,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.461713717489751e-13,
+   "inv_worst_at": [
+    90,
+    -30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -5362,6 +6582,48 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 2.1316282072803006e-14,
+   "inv_worst_at": [
+    -150,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "nsper",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.2927225399135965e-10,
+   "fwd_worst_at": [
+    -90,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.1316282072803006e-14,
+   "inv_worst_at": [
+    -150,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "nsper",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.2927225399135965e-10,
+   "fwd_worst_at": [
+    -90,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.5618982671915017e-14,
    "inv_worst_at": [
     -150,
     60
@@ -5508,6 +6770,48 @@
   },
   {
    "projection": "cass",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 1.1641532182693481e-10,
+   "fwd_worst_at": [
+    137,
+    -35
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.2902397730870118e-14,
+   "inv_worst_at": [
+    157,
+    -40
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "cass",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 2.3283064365386963e-10,
+   "fwd_worst_at": [
+    132,
+    -55
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.2902397730870118e-14,
+   "inv_worst_at": [
+    157,
+    -40
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "cass",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -5571,9 +6875,9 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.7763568394002505e-15,
+   "inv_max_deg": 1.4210854715202004e-14,
    "inv_worst_at": [
-    -100,
+    -50,
     10
    ],
    "inv_missing": 0,
@@ -5629,10 +6933,52 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 7.105427357601002e-15,
+   "inv_max_deg": 1.4210854715202004e-14,
    "inv_worst_at": [
-    -140,
-    40
+    -50,
+    10
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqdc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 108,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -80,
+    0
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -100,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqdc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 108,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -80,
+    0
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -100,
+    60
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -5753,6 +7099,36 @@
    "projection": "robin",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "robin",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "robin",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
    "fwd_max_m": 0.0,
@@ -5910,6 +7286,42 @@
   },
   {
    "projection": "eqearth",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.463796526328224e-08,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "close"
+  },
+  {
+   "projection": "eqearth",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.463796526328224e-08,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "close"
+  },
+  {
+   "projection": "eqearth",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -5985,7 +7397,7 @@
    "engine_version": "git main",
    "supported": true,
    "points": 63,
-   "fwd_max_m": 1.9893058914033534e-09,
+   "fwd_max_m": 1.9199706733309015e-09,
    "fwd_worst_at": [
     137,
     -10
@@ -6073,6 +7485,48 @@
   },
   {
    "projection": "tmerc-sphere",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_worst_at": [
+    177,
+    -40
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    117,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tmerc-sphere",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_worst_at": [
+    127,
+    -70
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    177,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tmerc-sphere",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": true,
@@ -6121,10 +7575,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 5.49065263322216e-14,
+   "inv_max_deg": 8.070214144311583e-14,
    "inv_worst_at": [
-    -3,
-    15
+    282,
+    45
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -6142,10 +7596,10 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 5.123796534383004e-14,
+   "inv_max_deg": 8.070214144311583e-14,
    "inv_worst_at": [
-    -3,
-    -60
+    282,
+    45
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -6217,6 +7671,48 @@
    "inv_worst_at": [
     27,
     0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd-far",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 325,
+   "fwd_max_m": 1.626484952547865e-08,
+   "fwd_worst_at": [
+    312,
+    45
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.070214144311583e-14,
+   "inv_worst_at": [
+    282,
+    45
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd-far",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 325,
+   "fwd_max_m": 1.626484952547865e-08,
+   "fwd_worst_at": [
+    312,
+    45
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.070214144311583e-14,
+   "inv_worst_at": [
+    282,
+    45
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -6347,6 +7843,48 @@
   },
   {
    "projection": "wintri",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.461392238570962e-14,
+   "inv_worst_at": [
+    -180,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wintri",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.5618982671915017e-14,
+   "inv_worst_at": [
+    -180,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wintri",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -6445,6 +7983,42 @@
   },
   {
    "projection": "aitoff",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aitoff",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.9199706733309015e-09,
+   "fwd_worst_at": [
+    -120,
+    -30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.4613922385709623e-14,
+   "inv_worst_at": [
+    -180,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aitoff",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -6537,6 +8111,48 @@
    "inv_worst_at": [
     -150,
     -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "hammer",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 2.08250058582033e-09,
+   "fwd_worst_at": [
+    -120,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.461392238570962e-14,
+   "inv_worst_at": [
+    -150,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "hammer",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 2.08250058582033e-09,
+   "fwd_worst_at": [
+    -120,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.461392238570962e-14,
+   "inv_worst_at": [
+    -150,
+    -30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -6641,6 +8257,48 @@
   },
   {
    "projection": "natearth",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.1368683772161603e-13,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "natearth",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.1368683772161603e-13,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "natearth",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -6720,6 +8378,48 @@
    "projection": "natearth2",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.079003701883655e-08,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.526512829121202e-13,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "natearth2",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.079003701883655e-08,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.526512829121202e-13,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "natearth2",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
    "fwd_max_m": 3.079003701883655e-08,
@@ -6837,6 +8537,42 @@
   },
   {
    "projection": "eck4",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 4.656612873077393e-10,
+   "fwd_worst_at": [
+    -180,
+    -30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eck4",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 4.6566128730773926e-09,
+   "fwd_worst_at": [
+    -150,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eck4",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -6930,6 +8666,36 @@
     -150,
     0
    ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eck6",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eck6",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -7047,6 +8813,36 @@
   },
   {
    "projection": "gall",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "gall",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "gall",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -7126,6 +8922,48 @@
    "projection": "vandg",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.3579312967732447e-09,
+   "fwd_worst_at": [
+    -90,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 9.237055564881302e-14,
+   "inv_worst_at": [
+    0,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "vandg",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.3579312967732447e-09,
+   "fwd_worst_at": [
+    -90,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 9.237055564881302e-14,
+   "inv_worst_at": [
+    0,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "vandg",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
    "fwd_max_m": 3.3579312967732447e-09,
@@ -7253,10 +9091,52 @@
    ],
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 1.1021821192326178e-14,
+   "inv_max_deg": 5.03684094566304e-14,
    "inv_worst_at": [
     -180,
-    -90
+    30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "bonne",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.03684094566304e-14,
+   "inv_worst_at": [
+    -180,
+    30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "bonne",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.727108843992958e-09,
+   "fwd_worst_at": [
+    -180,
+    -30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.03684094566304e-14,
+   "inv_worst_at": [
+    -180,
+    30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -7361,10 +9241,49 @@
    "fwd_worst_at": null,
    "fwd_missing": 0,
    "fwd_extra": 0,
-   "inv_max_deg": 3.499017183300205e-14,
+   "inv_max_deg": 3.375077994860476e-14,
    "inv_worst_at": [
-    45,
+    -15,
+    15
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "qsc",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 49,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 6.927791673660977e-14,
+   "inv_worst_at": [
+    15,
+    -15
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "qsc",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 49,
+   "fwd_max_m": 7.508562643358995e-09,
+   "fwd_worst_at": [
+    -30,
     -30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.451920159148495e-14,
+   "inv_worst_at": [
+    15,
+    -15
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -7479,6 +9398,36 @@
   },
   {
    "projection": "healpix",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "healpix",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "healpix",
    "engine": "geodesy",
    "engine_version": "0.15.0",
    "supported": false,
@@ -7556,6 +9505,36 @@
     -150,
     90
    ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "igh",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "igh",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -7651,6 +9630,36 @@
     -150,
     -30
    ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "times",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "times",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -7756,6 +9765,36 @@
    "projection": "eqc-sphere",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqc-sphere",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqc-sphere",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
    "supported": true,
    "points": 91,
    "fwd_max_m": 0.0,
@@ -7895,6 +9934,36 @@
    "projection": "merc-sphere",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "merc-sphere",
+   "engine": "projicio",
+   "engine_version": "0.2.1",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "merc-sphere",
+   "engine": "projicio-wasm",
+   "engine_version": "0.2.1",
    "supported": true,
    "points": 171,
    "fwd_max_m": 0.0,

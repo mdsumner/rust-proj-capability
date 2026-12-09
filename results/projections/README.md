@@ -4,62 +4,62 @@
 
 54 projection setups, each a grid of lon/lat points run through PROJ 9.10.0 (git 4f4929049efe67d9f3a3ea3bfed7c243020d1c23) with `Transformer.from_pipeline` and through every engine. Generated 2026-12-08T03:26:00+00:00. Each projection links to a page with the numbers and a map drawn by every engine; [proj-check.md](proj-check.md) is PROJ's own round trip. Machine-readable: `summary.json`.
 
-| projection | proj4rs | proj4rs-main | proj4rs-wasm | proj-core | wbprojection | terrio-crs | geodesy | proj4js | math.gl |
-|---|---|---|---|---|---|---|---|---|---|
-| [merc](pages/merc.md) | exact | exact | exact | exact | exact | exact | exact | exact | exact |
-| [webmerc](pages/webmerc.md) | exact | exact | exact | -- | exact | exact | exact | -- | -- |
-| [tmerc](pages/tmerc.md) | exact | exact | exact | exact | OFF 949.4 m | exact | exact | exact | exact |
-| [etmerc](pages/etmerc.md) | exact | exact | exact | -- | -- | exact | -- | exact | exact |
-| [utm](pages/utm.md) | exact | exact | exact | exact | OFF 6.937 m | exact | exact | exact | exact |
-| [lcc](pages/lcc.md) | exact | exact | exact | -- | exact | exact | exact | exact | exact |
-| [aea](pages/aea.md) | exact | exact | exact | -- | exact | exact | -- | gaps | exact |
-| [leac](pages/leac.md) | exact | exact | exact | -- | -- | -- | -- | -- | -- |
-| [stere-polar](pages/stere-polar.md) | exact | exact | exact | exact | exact | gaps | -- | exact | exact |
-| [stere-oblique](pages/stere-oblique.md) | exact | exact | exact | -- | OFF 9.124 km | exact | -- | exact | exact |
-| [ups](pages/ups.md) | exact | exact | exact | -- | OFF 2,856 km | gaps | -- | -- | -- |
-| [sterea](pages/sterea.md) | exact | exact | exact | -- | OFF 4.192 km | exact | -- | exact | exact |
-| [somerc](pages/somerc.md) | exact | exact | exact | -- | OFF 2,844 km | exact | OFF 0.052 deg | exact | exact |
-| [laea](pages/laea.md) | close | exact | exact | -- | OFF 15.43 km | exact | exact | gaps | close |
-| [laea-polar](pages/laea-polar.md) | close | exact | exact | close | OFF 8.327 km | exact | OFF 1.741e+04 km | gaps | close |
-| [moll](pages/moll.md) | OFF 112.5 m (known) | OFF 112.5 m (known) | OFF 112.5 m (known) | -- | OFF 112.5 m | exact | -- | OFF 112.5 m | OFF 112.5 m |
-| [wag4](pages/wag4.md) | exact | exact | close | -- | OFF 8,740 km | exact | -- | -- | -- |
-| [wag5](pages/wag5.md) | exact | exact | exact | -- | OFF 8,329 km | exact | -- | -- | -- |
-| [geos](pages/geos.md) | exact | exact | exact | -- | OFF 4,459 km | exact | -- | exact | exact |
-| [eqc](pages/eqc.md) | OFF 29 km (known) | exact | exact | OFF 29 km | OFF 29 km | exact | -- | OFF 2.002e+04 km | OFF 29 km |
-| [aeqd](pages/aeqd.md) | exact | exact | exact | -- | OFF 125.7 km | exact | -- | exact | exact |
-| [aeqd-polar](pages/aeqd-polar.md) | exact | exact | exact | -- | OFF 16.79 km | exact | -- | exact | exact |
-| [krovak](pages/krovak.md) | exact | exact | exact | -- | OFF 1,998 km | exact | -- | exact | exact |
-| [mill](pages/mill.md) | exact | exact | exact | -- | gaps | exact | -- | gaps | exact |
-| [cea](pages/cea.md) | close | exact | exact | -- | OFF 3.6e+02 deg | exact | -- | gaps | exact |
-| [poly](pages/poly.md) | -- | exact | exact | -- | OFF 25.12 km | exact | -- | gaps | exact |
-| [ortho](pages/ortho.md) | -- (known) | exact | exact | -- | OFF 33.69 km | exact | -- | OFF 33.69 km | OFF 33.69 km |
-| [gnom](pages/gnom.md) | -- | exact | exact | -- | exact | exact | -- | gaps | exact |
-| [sinu](pages/sinu.md) | -- | exact | exact | -- | OFF 35.6 km | exact | -- | gaps | exact |
-| [omerc](pages/omerc.md) | -- | exact | exact | -- | OFF 2,111 km | exact | OFF 448.3 km | gaps | exact |
-| [tpers](pages/tpers.md) | -- | exact | exact | -- | -- | exact | -- | exact | exact |
-| [nsper](pages/nsper.md) | -- | exact | exact | -- | -- | exact | -- | -- | -- |
-| [cass](pages/cass.md) | -- | exact | exact | OFF 0.00054 deg | OFF 0.00054 deg | exact | -- | gaps | exact |
-| [eqdc](pages/eqdc.md) | -- | exact | exact | -- | -- | exact | -- | gaps | exact |
-| [robin](pages/robin.md) | -- (known) | exact | exact | -- | OFF 1,304 km | exact | -- | OFF 1.698 m | exact |
-| [eqearth](pages/eqearth.md) | -- (known) | close (known) | close (known) | -- | close | close | -- | close | gaps |
-| [tmerc-sphere](pages/tmerc-sphere.md) | OFF 80 deg | exact | exact | -- | OFF 911.1 m | exact | OFF 19.26 km | -- | -- |
-| [aeqd-far](pages/aeqd-far.md) | exact | exact | exact | -- | OFF 204.2 km | exact | -- | exact | exact |
-| [wintri](pages/wintri.md) | -- | -- | -- | -- | gaps | OFF 3,637 km | -- | -- | -- |
-| [aitoff](pages/aitoff.md) | -- | -- | -- | -- | gaps | gaps | -- | -- | -- |
-| [hammer](pages/hammer.md) | -- | -- | -- | -- | exact | exact | -- | -- | -- |
-| [natearth](pages/natearth.md) | -- | -- | -- | -- | gaps | gaps | -- | -- | -- |
-| [natearth2](pages/natearth2.md) | -- | -- | -- | -- | exact | exact | -- | -- | -- |
-| [eck4](pages/eck4.md) | -- | -- | -- | -- | gaps | gaps | -- | -- | -- |
-| [eck6](pages/eck6.md) | -- | -- | -- | -- | exact | exact | -- | gaps | OFF 1.8e+02 deg |
-| [gall](pages/gall.md) | -- | -- | -- | -- | OFF 2,601 km | exact | -- | -- | -- |
-| [vandg](pages/vandg.md) | -- | -- | -- | -- | gaps | exact | -- | gaps | close |
-| [bonne](pages/bonne.md) | -- | -- | -- | -- | OFF 73.73 km | exact | -- | exact | exact |
-| [qsc](pages/qsc.md) | -- | -- | -- | -- | -- | exact | -- | exact | exact |
-| [healpix](pages/healpix.md) | -- | -- | -- | -- | -- | exact | -- | -- | -- |
-| [igh](pages/igh.md) | -- | -- | -- | -- | -- | exact | -- | -- | -- |
-| [times](pages/times.md) | -- | -- | -- | -- | exact | exact | -- | -- | -- |
-| [eqc-sphere](pages/eqc-sphere.md) | exact | exact | exact | -- | exact | exact | -- | OFF 2.002e+04 km | exact |
-| [merc-sphere](pages/merc-sphere.md) | exact | exact | exact | -- | OFF 28.37 km | exact | OFF 35.59 km | exact | exact |
+| projection | proj4rs | proj4rs-main | proj4rs-wasm | proj-core | wbprojection | terrio-crs | projicio | projicio-wasm | geodesy | proj4js | math.gl |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [merc](pages/merc.md) | exact | exact | exact | exact | exact | exact | exact | exact | exact | exact | exact |
+| [webmerc](pages/webmerc.md) | exact | exact | exact | -- | exact | exact | exact | exact | exact | -- | -- |
+| [tmerc](pages/tmerc.md) | exact | exact | exact | exact | OFF 949.4 m | exact | exact | exact | exact | exact | exact |
+| [etmerc](pages/etmerc.md) | exact | exact | exact | -- | -- | exact | exact | exact | -- | exact | exact |
+| [utm](pages/utm.md) | exact | exact | exact | exact | OFF 6.937 m | exact | exact | exact | exact | exact | exact |
+| [lcc](pages/lcc.md) | exact | exact | exact | -- | exact | exact | exact | exact | exact | exact | exact |
+| [aea](pages/aea.md) | exact | exact | exact | -- | exact | exact | exact | exact | -- | gaps | exact |
+| [leac](pages/leac.md) | exact | exact | exact | -- | -- | -- | exact | exact | -- | -- | -- |
+| [stere-polar](pages/stere-polar.md) | exact | exact | exact | exact | exact | gaps | exact | exact | -- | exact | exact |
+| [stere-oblique](pages/stere-oblique.md) | exact | exact | exact | -- | OFF 9.124 km | exact | exact | exact | -- | exact | exact |
+| [ups](pages/ups.md) | exact | exact | exact | -- | OFF 2,856 km | gaps | exact | exact | -- | -- | -- |
+| [sterea](pages/sterea.md) | exact | exact | exact | -- | OFF 4.192 km | exact | exact | exact | -- | exact | exact |
+| [somerc](pages/somerc.md) | exact | exact | exact | -- | OFF 2,844 km | exact | exact | exact | OFF 0.052 deg | exact | exact |
+| [laea](pages/laea.md) | close | exact | exact | -- | OFF 15.43 km | exact | exact | exact | exact | gaps | close |
+| [laea-polar](pages/laea-polar.md) | close | exact | exact | close | OFF 8.327 km | exact | exact | exact | OFF 1.741e+04 km | gaps | close |
+| [moll](pages/moll.md) | OFF 112.5 m (known) | OFF 112.5 m (known) | OFF 112.5 m (known) | -- | OFF 112.5 m | exact | exact | exact | -- | OFF 112.5 m | OFF 112.5 m |
+| [wag4](pages/wag4.md) | exact | exact | close | -- | OFF 8,740 km | exact | exact | close | -- | -- | -- |
+| [wag5](pages/wag5.md) | exact | exact | exact | -- | OFF 8,329 km | exact | exact | exact | -- | -- | -- |
+| [geos](pages/geos.md) | exact | exact | exact | -- | OFF 4,459 km | exact | exact | exact | -- | exact | exact |
+| [eqc](pages/eqc.md) | OFF 29 km (known) | exact | exact | OFF 29 km | OFF 29 km | exact | exact | exact | -- | OFF 2.002e+04 km | OFF 29 km |
+| [aeqd](pages/aeqd.md) | exact | exact | exact | -- | OFF 125.7 km | exact | exact | exact | -- | exact | exact |
+| [aeqd-polar](pages/aeqd-polar.md) | exact | exact | exact | -- | OFF 16.79 km | exact | exact | exact | -- | exact | exact |
+| [krovak](pages/krovak.md) | exact | exact | exact | -- | OFF 1,998 km | exact | exact | exact | -- | exact | exact |
+| [mill](pages/mill.md) | exact | exact | exact | -- | gaps | exact | exact | exact | -- | gaps | exact |
+| [cea](pages/cea.md) | close | exact | exact | -- | OFF 3.6e+02 deg | exact | exact | exact | -- | gaps | exact |
+| [poly](pages/poly.md) | -- | exact | exact | -- | OFF 25.12 km | exact | exact | exact | -- | gaps | exact |
+| [ortho](pages/ortho.md) | -- (known) | exact | exact | -- | OFF 33.69 km | exact | exact | exact | -- | OFF 33.69 km | OFF 33.69 km |
+| [gnom](pages/gnom.md) | -- | exact | exact | -- | exact | exact | exact | exact | -- | gaps | exact |
+| [sinu](pages/sinu.md) | -- | exact | exact | -- | OFF 35.6 km | exact | exact | exact | -- | gaps | exact |
+| [omerc](pages/omerc.md) | -- | exact | exact | -- | OFF 2,111 km | exact | exact | exact | OFF 448.3 km | gaps | exact |
+| [tpers](pages/tpers.md) | -- | exact | exact | -- | -- | exact | exact | exact | -- | exact | exact |
+| [nsper](pages/nsper.md) | -- | exact | exact | -- | -- | exact | exact | exact | -- | -- | -- |
+| [cass](pages/cass.md) | -- | exact | exact | OFF 0.00054 deg | OFF 0.00054 deg | exact | exact | exact | -- | gaps | exact |
+| [eqdc](pages/eqdc.md) | -- | exact | exact | -- | -- | exact | exact | exact | -- | gaps | exact |
+| [robin](pages/robin.md) | -- (known) | exact | exact | -- | OFF 1,304 km | exact | exact | exact | -- | OFF 1.698 m | exact |
+| [eqearth](pages/eqearth.md) | -- (known) | close (known) | close (known) | -- | close | close | close | close | -- | close | gaps |
+| [tmerc-sphere](pages/tmerc-sphere.md) | OFF 80 deg | exact | exact | -- | OFF 911.1 m | exact | exact | exact | OFF 19.26 km | -- | -- |
+| [aeqd-far](pages/aeqd-far.md) | exact | exact | exact | -- | OFF 204.2 km | exact | exact | exact | -- | exact | exact |
+| [wintri](pages/wintri.md) | -- | -- | -- | -- | gaps | OFF 3,637 km | exact | exact | -- | -- | -- |
+| [aitoff](pages/aitoff.md) | -- | -- | -- | -- | gaps | gaps | exact | exact | -- | -- | -- |
+| [hammer](pages/hammer.md) | -- | -- | -- | -- | exact | exact | exact | exact | -- | -- | -- |
+| [natearth](pages/natearth.md) | -- | -- | -- | -- | gaps | gaps | exact | exact | -- | -- | -- |
+| [natearth2](pages/natearth2.md) | -- | -- | -- | -- | exact | exact | exact | exact | -- | -- | -- |
+| [eck4](pages/eck4.md) | -- | -- | -- | -- | gaps | gaps | exact | exact | -- | -- | -- |
+| [eck6](pages/eck6.md) | -- | -- | -- | -- | exact | exact | exact | exact | -- | gaps | OFF 1.8e+02 deg |
+| [gall](pages/gall.md) | -- | -- | -- | -- | OFF 2,601 km | exact | exact | exact | -- | -- | -- |
+| [vandg](pages/vandg.md) | -- | -- | -- | -- | gaps | exact | exact | exact | -- | gaps | close |
+| [bonne](pages/bonne.md) | -- | -- | -- | -- | OFF 73.73 km | exact | exact | exact | -- | exact | exact |
+| [qsc](pages/qsc.md) | -- | -- | -- | -- | -- | exact | exact | exact | -- | exact | exact |
+| [healpix](pages/healpix.md) | -- | -- | -- | -- | -- | exact | exact | exact | -- | -- | -- |
+| [igh](pages/igh.md) | -- | -- | -- | -- | -- | exact | exact | exact | -- | -- | -- |
+| [times](pages/times.md) | -- | -- | -- | -- | exact | exact | exact | exact | -- | -- | -- |
+| [eqc-sphere](pages/eqc-sphere.md) | exact | exact | exact | -- | exact | exact | exact | exact | -- | OFF 2.002e+04 km | exact |
+| [merc-sphere](pages/merc-sphere.md) | exact | exact | exact | -- | OFF 28.37 km | exact | exact | exact | OFF 35.59 km | exact | exact |
 
 ## Verdict counts
 
@@ -71,6 +71,8 @@
 | proj-core | 4 | 1 | 2 | 0 | 47 | 0 |
 | wbprojection | 11 | 1 | 28 | 6 | 8 | 0 |
 | terrio-crs | 46 | 1 | 1 | 5 | 1 | 0 |
+| projicio | 53 | 1 | 0 | 0 | 0 | 0 |
+| projicio-wasm | 52 | 2 | 0 | 0 | 0 | 0 |
 | geodesy | 6 | 0 | 5 | 0 | 43 | 0 |
 | proj4js | 18 | 1 | 5 | 13 | 17 | 0 |
 | math.gl | 29 | 3 | 4 | 1 | 17 | 0 |

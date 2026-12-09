@@ -61,6 +61,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | -- |  |  |  | dst: unsupported projection: PROJ +proj=rhealpix is not supported by wbprojection |  |
 | terrio-crs | exact | 0 mm | <0.001 mm | -20009043.561, -8674831.599 |  |  |
 | terrio-crs+fallback | exact | 0 mm | <0.001 mm | -20009043.561, -8674831.599 |  |  |
+| projicio | exact | 0 mm | 0 mm | -20009043.561, -8674831.599 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

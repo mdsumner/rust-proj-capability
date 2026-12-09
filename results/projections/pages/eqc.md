@@ -24,6 +24,8 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | OFF 29 km | 29 km | [-180, -60] | 0.24 deg | [-180, -60] |  |  |  |
 | wbprojection | 0.3.3 | OFF 29 km | 29 km | [-180, -60] | 0.24 deg | [-180, -60] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | 0 |  | 0 |  |  |  |  |
+| projicio | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
+| projicio-wasm | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'eqc' not found: eqc ellps=WGS84 lat_ts=30 | | | | | | |
 | proj4js | 2.22.0 | OFF 2.002e+04 km | 2.002e+04 km | [-180, -90] | 0.24 deg | [-180, -60] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | OFF 29 km | 29 km | [-180, -60] | 0.24 deg | [-180, -60] |  |  |  |

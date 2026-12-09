@@ -73,3 +73,4 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | exact | 0.128 mm | 0.235 mm | 109.2 m | 433938.158584, 289280.164322 |  |  |
 | terrio-crs | exact | 0.00994 mm | 0.00995 mm | 109.2 m | 433938.158584, 289280.164204 |  |  |
 | terrio-crs+fallback | exact | 0.00994 mm | 0.00995 mm | 109.2 m | 433938.158584, 289280.164204 |  |  |
+| projicio | exact | <0.001 mm | <0.001 mm | 109.2 m | 433938.158586, 289280.164194 |  |  |

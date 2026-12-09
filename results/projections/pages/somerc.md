@@ -24,6 +24,8 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: somerc | | | | | | |
 | wbprojection | 0.3.3 | OFF 2,844 km | 2,844 km | [25, 35] | 25 deg | [25, 35] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [10, 45] | 3.6e-14 deg | [5, 50] |  |  |  |
+| projicio | 0.2.1 | exact | <1 nm | [10, 45] | 3.6e-14 deg | [5, 50] |  |  |  |
+| projicio-wasm | 0.2.1 | exact | <1 nm | [0, 35] | 4.3e-14 deg | [5, 50] |  |  |  |
 | geodesy | 0.15.0 | OFF 0.052 deg | <1 nm | [15, 40] | 0.052 deg | [-5, 55] |  |  |  |
 | proj4js | 2.22.0 | exact | <1 nm | [15, 55] | 1.8e-09 deg | [-5, 40] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | exact | <1 nm | [15, 55] | 1.8e-09 deg | [-5, 40] |  |  |  |

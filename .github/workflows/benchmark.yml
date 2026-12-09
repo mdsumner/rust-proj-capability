@@ -64,7 +64,9 @@ jobs:
           tool: wasm-pack
       - uses: Swatinem/rust-cache@v2
         with:
-          workspaces: engines/rust-projections
+          workspaces: |
+            engines/rust-projections
+            engines/projicio-wasm
 
       - name: Build PROJ and pyproj from ${{ env.PROJ_REF }}
         run: |
@@ -81,6 +83,9 @@ jobs:
         run: |
           cargo update --manifest-path engines/rust-projections/Cargo.toml -p 'git+https://github.com/3liz/proj4rs?branch=main#proj4rs'
           engines/js/build-proj4rs-wasm.sh "$PROJ4RS_REF"
+
+      - name: projicio as wasm
+        run: engines/js/build-projicio-wasm.sh
 
       - name: Engines and pages
         run: ./run-projections.sh

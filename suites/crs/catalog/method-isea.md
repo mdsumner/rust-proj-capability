@@ -61,6 +61,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | wbprojection | -- |  |  |  | dst: unsupported projection: PROJ +proj=isea is not supported by wbprojection |  |
 | terrio-crs | OFF | 15.15 km | 14.79 km | 11140072.073, -6179576.358 |  |  |
 | terrio-crs+fallback | OFF | 15.15 km | 14.79 km | 11140072.073, -6179576.358 |  |  |
+| projicio | exact | 0 mm | 0 mm | 11139011.780, -6164461.280 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 
