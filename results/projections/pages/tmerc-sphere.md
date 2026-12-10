@@ -12,7 +12,7 @@ Source lon/lat for every engine: `+proj=longlat +R=6371000 +no_defs`. Window lon
 
 Why this entry: spherical tmerc with lat_0, and at the equator (PROJ bc0c9f3e, 2020; ca23885d, 2026-02).
 
-PROJ round trip (its inverse of its forward): worst 2.1e-14 deg at [177, -60].
+PROJ round trip (its inverse of its forward): worst 1.4e-14 deg at [167, -70].
 
 ![tmerc-sphere by engine](../maps/tmerc-sphere.svg)
 
@@ -20,14 +20,14 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 
 | engine | version | verdict | forward, worst | at lon, lat | inverse, worst | at lon, lat | no forward | no inverse | answers where PROJ refuses |
 |---|---|---|---|---|---|---|---|---|---|
-| proj4rs | 0.2.1 | OFF 80 deg | 94.9 mm | [117, 0] | 80 deg | [157, -40] |  |  |  |
-| proj4rs-main | git main | exact | <1 nm | [137, -10] | 1.7e-14 deg | [177, -80] |  |  |  |
-| proj4rs-wasm | git d036e37 2026-11-16 | exact | <1 nm | [127, -20] | 1.7e-14 deg | [177, -80] |  |  |  |
+| proj4rs | 0.2.1 | OFF 80 deg | 94.9 mm | [117, 0] | 80 deg | [127, -40] |  |  |  |
+| proj4rs-main | git main | exact | 0 |  | 3.6e-15 deg | [137, -30] |  |  |  |
+| proj4rs-wasm | git d036e37 2026-11-16 | exact | <1 nm | [167, -70] | 1.4e-14 deg | [167, -70] |  |  |  |
 | proj-core | 0.12.0 | -- | geographic: unsupported CRS semantics: PROJ geographic CRS definition uses unsupported PROJ parameter `+r`: custom ellipsoid parameters are not supported; use a supported +ellps value | | | | | | |
 | wbprojection | 0.3.3 | OFF 911.1 m | 911.1 m | [177, 0] | 0.052 deg | [177, -60] |  |  |  |
-| terrio-crs | 0.1.0 + fallback | exact | <1 nm | [137, -10] | 1.7e-14 deg | [177, -80] |  |  |  |
-| projicio | 0.2.1 | exact | <1 nm | [177, -40] | 1.4e-14 deg | [117, -50] |  |  |  |
-| projicio-wasm | 0.2.1 | exact | <1 nm | [127, -70] | 1.4e-14 deg | [177, -60] |  |  |  |
+| terrio-crs | 0.1.0 + fallback | exact | <1 nm | [177, -30] | 3.6e-15 deg | [137, -30] |  |  |  |
+| projicio | 0.2.1 | exact | <1 nm | [137, -10] | 1.8e-14 deg | [137, -10] |  |  |  |
+| projicio-wasm | 0.2.1 | exact | <1 nm | [137, -10] | 1.8e-14 deg | [157, -20] |  |  |  |
 | geodesy | 0.15.0 | OFF 19.26 km | 19.26 km | [117, 0] | 0.17 deg | [147, 0] |  |  |  |
 | proj4js | 2.22.0 | -- | Incorrect elliptical usage. Try using the +approx option in the proj string, or PROJECTION["Fast_Transverse_Mercator"] in the WKT. | | | | | | |
 | math.gl | 5.0.0-alpha.18 | -- | Spherical transverse Mercator requires +approx | | | | | | |

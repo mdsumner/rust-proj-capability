@@ -23,7 +23,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj4rs-wasm | git d036e37 2026-11-16 | -- | Projection not found | | | | | | |
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: qsc | | | | | | |
 | wbprojection | 0.3.3 | -- | unsupported projection: PROJ +proj=qsc is not supported by wbprojection | | | | | | |
-| terrio-crs | 0.1.0 + fallback | exact | 0 |  | 3.4e-14 deg | [-15, 15] |  |  |  |
+| terrio-crs | 0.1.0 + fallback | exact | 0 |  | 3.5e-14 deg | [45, -30] |  |  |  |
 | projicio | 0.2.1 | exact | 0 |  | 6.9e-14 deg | [15, -15] |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-30, -30] | 7.5e-14 deg | [15, -15] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'qsc' not found: qsc ellps=WGS84 lat_0=0 lon_0=0 | | | | | | |

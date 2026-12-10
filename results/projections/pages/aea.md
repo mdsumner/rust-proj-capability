@@ -19,12 +19,12 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | engine | version | verdict | forward, worst | at lon, lat | inverse, worst | at lon, lat | no forward | no inverse | answers where PROJ refuses |
 |---|---|---|---|---|---|---|---|---|---|
 | proj4rs | 0.2.1 | exact | <1 nm | [-50, 10] | 6.4e-14 deg | [-100, 50] |  |  |  |
-| proj4rs-main | git main | exact | <1 nm | [-140, 60] | 2.8e-14 deg | [-110, 60] |  |  |  |
+| proj4rs-main | git main | exact | <1 nm | [-140, 60] | 1.4e-14 deg | [-60, 50] |  |  |  |
 | proj4rs-wasm | git d036e37 2026-11-16 | exact | <1 nm | [-140, 60] | 2.8e-14 deg | [-110, 60] |  |  |  |
 | proj-core | 0.12.0 | -- | operation selection failed: no compatible registry operation found for source EPSG:0 target EPSG:0 | | | | | | |
 | wbprojection | 0.3.3 | exact | <1 nm | [-80, 30] | 8.9e-14 deg | [-140, 60] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [-140, 60] | 5e-14 deg | [-130, 60] |  |  |  |
-| projicio | 0.2.1 | exact | <1 nm | [-140, 60] | 2.8e-14 deg | [-110, 60] |  |  |  |
+| projicio | 0.2.1 | exact | <1 nm | [-140, 60] | 1.4e-14 deg | [-60, 50] |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-140, 60] | 2.8e-14 deg | [-110, 60] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'aea' not found: aea ellps=GRS80 lat_0=23 lon_0=-96 lat_1=29.5 lat_2=45.5 | | | | | | |
 | proj4js | 2.22.0 | gaps | 0 |  | 0 |  | 70 | 70 |  |

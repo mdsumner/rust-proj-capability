@@ -54,9 +54,9 @@ PROJ 9.10.0's inverse of its own forward result, against the input point, for ev
 | [utm](pages/utm.md) | 2.1e-14 deg | [147, -60] |  |
 | [mill](pages/mill.md) | 2.1e-14 deg | [-180, 60] |  |
 | [gnom](pages/gnom.md) | 2.1e-14 deg | [-180, -60] |  |
-| [tmerc-sphere](pages/tmerc-sphere.md) | 2.1e-14 deg | [177, -60] |  |
 | [healpix](pages/healpix.md) | 2.1e-14 deg | [-180, -60] |  |
 | [eqdc](pages/eqdc.md) | 2e-14 deg | [-150, 50] |  |
 | [aeqd-polar](pages/aeqd-polar.md) | 1.8e-14 deg | [-180, 15] |  |
 | [laea-polar](pages/laea-polar.md) | 1.4e-14 deg | [-180, -80] |  |
+| [tmerc-sphere](pages/tmerc-sphere.md) | 1.4e-14 deg | [167, -70] |  |
 | [merc-sphere](pages/merc-sphere.md) | 7.1e-15 deg | [-180, -60] |  |

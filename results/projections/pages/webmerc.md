@@ -24,7 +24,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: webmerc | | | | | | |
 | wbprojection | 0.3.3 | exact | <1 nm | [-180, 80] | 2.9e-14 deg | [-180, 80] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [-180, -40] | 0 |  |  |  |  |
-| projicio | 0.2.1 | exact | <1 nm | [-180, -40] | 0 |  |  |  |  |
+| projicio | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-180, -40] | 7.1e-15 deg | [-180, -40] |  |  |  |
 | geodesy | 0.15.0 | exact | <1 nm | [-180, 80] | 2.8e-14 deg | [-180, 0] |  |  |  |
 | proj4js | 2.22.0 | -- | Could not get projection name from: +proj=webmerc +ellps=WGS84 | | | | | | |

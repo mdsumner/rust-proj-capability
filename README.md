@@ -25,7 +25,7 @@ proj4rs main: **38 of 40** exact
 
 Recent PROJ commits by projection, and whether proj4rs has each one. 38 of 167 PROJ projections are in proj4rs.
 
-**2** ported projections changed upstream in the last 180 days
+**6** ported projections changed upstream in the last 180 days
 
 </div>
 
