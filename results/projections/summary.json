@@ -1,9 +1,9 @@
 {
  "environment": {
   "schema_version": 1,
-  "generated": "2026-12-11T03:32:12+00:00",
+  "generated": "2026-12-12T03:30:14+00:00",
   "proj_version": "9.10.0",
-  "proj_git_sha": "4fa53b8bfed573f63eb7005b19a674c541908072",
+  "proj_git_sha": "9d27c111b7ff4fb02d1f366d075265b839e6e8b6",
   "pyproj_version": "3.8.0",
   "defaults": {
    "lon": [
