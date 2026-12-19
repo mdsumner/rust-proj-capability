@@ -1,10 +1,10 @@
 {
  "environment": {
-  "generated": "2026-12-18T03:25:06+00:00",
+  "generated": "2026-12-19T03:24:25+00:00",
   "proj_head": "be5018c6d56daa87d0e133a8beed556b5312a9f8",
   "proj_date": "2026-12-16",
-  "proj4rs_head": "d036e37c85ed06121cf6b4b98bb202ad2ca138e6",
-  "proj4rs_date": "2026-11-16",
+  "proj4rs_head": "e50d7033b2997eb2ffaf129b1908ae676a856f4d",
+  "proj4rs_date": "2026-12-18",
   "since": "180 days ago"
  },
  "projections": [
@@ -829,13 +829,7 @@
    "file": "som.cpp",
    "proj4rs": false,
    "suite": [],
-   "proj_commits": [
-    {
-     "sha": "7821d1bc9b8d65ac23a35a9479beeb67bd438ef0",
-     "date": "2026-06-21",
-     "subject": "som: avoid cppcheck warning"
-    }
-   ]
+   "proj_commits": []
   },
   {
    "name": "mbt_fps",
@@ -912,13 +906,7 @@
    "file": "som.cpp",
    "proj4rs": false,
    "suite": [],
-   "proj_commits": [
-    {
-     "sha": "7821d1bc9b8d65ac23a35a9479beeb67bd438ef0",
-     "date": "2026-06-21",
-     "subject": "som: avoid cppcheck warning"
-    }
-   ]
+   "proj_commits": []
   },
   {
    "name": "mod_krovak",
@@ -1278,13 +1266,7 @@
    "file": "som.cpp",
    "proj4rs": false,
    "suite": [],
-   "proj_commits": [
-    {
-     "sha": "7821d1bc9b8d65ac23a35a9479beeb67bd438ef0",
-     "date": "2026-06-21",
-     "subject": "som: avoid cppcheck warning"
-    }
-   ]
+   "proj_commits": []
   },
   {
    "name": "somerc",
