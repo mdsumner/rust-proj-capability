@@ -1,8 +1,8 @@
 {
  "environment": {
-  "generated": "2026-12-23T03:24:35+00:00",
-  "proj_head": "1de023e6193bb991af6064e298294b882b90aa8c",
-  "proj_date": "2026-12-22",
+  "generated": "2026-12-24T03:26:17+00:00",
+  "proj_head": "85154a1bd9c6f859fc9d6014e9436a06138f6300",
+  "proj_date": "2026-12-23",
   "proj4rs_head": "e50d7033b2997eb2ffaf129b1908ae676a856f4d",
   "proj4rs_date": "2026-12-18",
   "since": "180 days ago"
@@ -557,6 +557,11 @@
    "suite": [],
    "proj_commits": [
     {
+     "sha": "85154a1bd9c6f859fc9d6014e9436a06138f6300",
+     "date": "2026-12-23",
+     "subject": "Do not allow negative gores in the interrupted projection (#5013)"
+    },
+    {
      "sha": "56dfc1983ee6f85c63d394fba0639ed688cf8381",
      "date": "2025-05-04",
      "subject": "Add hourglass projection"
@@ -612,6 +617,11 @@
    "proj4rs": false,
    "suite": [],
    "proj_commits": [
+    {
+     "sha": "85154a1bd9c6f859fc9d6014e9436a06138f6300",
+     "date": "2026-12-23",
+     "subject": "Do not allow negative gores in the interrupted projection (#5013)"
+    },
     {
      "sha": "3ea8770dcda2b9a11ac8a40098c86de694fdc26b",
      "date": "2026-08-31",
