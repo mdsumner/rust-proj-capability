@@ -1,0 +1,160 @@
+[
+ {
+  "name": "nsidc-grid-in-3031",
+  "description": "3412 full grid (7900 x 8300 km) in an EPSG:3031 view",
+  "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   -3950000,
+   -3950000,
+   3950000,
+   4350000
+  ],
+  "bend": 0.0,
+  "warns_expected_by_threshold": false,
+  "maxErrorFraction": 0.0,
+  "maxErrorPixelsAt600": 0.0,
+  "maxError_m": 0.0
+ },
+ {
+  "name": "nsidc-grid-in-laea",
+  "description": "3412 full grid in a south polar LAEA view",
+  "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "viewCrs": "+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   -3950000,
+   -3950000,
+   3950000,
+   4350000
+  ],
+  "bend": 0.017273,
+  "warns_expected_by_threshold": true,
+  "maxErrorFraction": 0.020886,
+  "maxErrorPixelsAt600": 17.72,
+  "maxError_m": 223976.1
+ },
+ {
+  "name": "nsidc-1600km-in-laea",
+  "description": "3412 tile 1600 km (Ross Sea) in a south polar LAEA view",
+  "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "viewCrs": "+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   -800000,
+   -2000000,
+   800000,
+   -400000
+  ],
+  "bend": 0.004849,
+  "warns_expected_by_threshold": false,
+  "maxErrorFraction": 0.005022,
+  "maxErrorPixelsAt600": 4.26,
+  "maxError_m": 11561.8
+ },
+ {
+  "name": "nsidc-400km-in-laea",
+  "description": "3412 tile 400 km (Ross Sea) in a south polar LAEA view",
+  "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "viewCrs": "+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   -200000,
+   -1400000,
+   200000,
+   -1000000
+  ],
+  "bend": 0.001219,
+  "warns_expected_by_threshold": false,
+  "maxErrorFraction": 0.001221,
+  "maxErrorPixelsAt600": 1.04,
+  "maxError_m": 705.7
+ },
+ {
+  "name": "lonlat-cap-in-3031",
+  "description": "Longitude/latitude grid -180..180, -90..-60 in an EPSG:3031 view",
+  "sourceCrs": "EPSG:4326",
+  "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   -180,
+   -90,
+   180,
+   -60
+  ],
+  "bend": 2.0,
+  "warns_expected_by_threshold": true,
+  "maxErrorFraction": 2.0,
+  "maxErrorPixelsAt600": 1697.06,
+  "maxError_m": 6666268.1,
+  "center": [
+   0,
+   -90
+  ],
+  "zoom": 2.6
+ },
+ {
+  "name": "lonlat-10x5deg-in-3031",
+  "description": "Longitude/latitude tile 160..170 E, 75..70 S in an EPSG:3031 view",
+  "sourceCrs": "EPSG:4326",
+  "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   160,
+   -75,
+   170,
+   -70
+  ],
+  "bend": 0.038737,
+  "warns_expected_by_threshold": true,
+  "maxErrorFraction": 0.038737,
+  "maxErrorPixelsAt600": 32.87,
+  "maxError_m": 25047.1
+ },
+ {
+  "name": "lonlat-1x1deg-in-3031",
+  "description": "Longitude/latitude tile 166..167 E, 78..77 S in an EPSG:3031 view",
+  "sourceCrs": "EPSG:4326",
+  "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   166,
+   -78,
+   167,
+   -77
+  ],
+  "bend": 0.004271,
+  "warns_expected_by_threshold": false,
+  "maxErrorFraction": 0.004271,
+  "maxErrorPixelsAt600": 3.62,
+  "maxError_m": 480.3
+ },
+ {
+  "name": "utm58s-100km-in-3031",
+  "description": "UTM 58 S tile 100 km near McMurdo in an EPSG:3031 view",
+  "sourceCrs": "+proj=utm +zone=58 +south +datum=WGS84 +units=m +no_defs",
+  "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   500000,
+   1300000,
+   600000,
+   1400000
+  ],
+  "bend": 0.000293,
+  "warns_expected_by_threshold": false,
+  "maxErrorFraction": 0.000293,
+  "maxErrorPixelsAt600": 0.25,
+  "maxError_m": 40.7
+ },
+ {
+  "name": "3031-tile-in-3031",
+  "description": "EPSG:3031 tile in an EPSG:3031 view (same CRS)",
+  "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "bounds": [
+   -500000,
+   -1500000,
+   500000,
+   -500000
+  ],
+  "bend": 0.0,
+  "warns_expected_by_threshold": false,
+  "maxErrorFraction": 0.0,
+  "maxErrorPixelsAt600": 0.0,
+  "maxError_m": 0.0
+ }
+]

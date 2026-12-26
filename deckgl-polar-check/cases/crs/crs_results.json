@@ -1,0 +1,674 @@
+[
+ {
+  "crs": "EPSG:3031",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3031; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3031",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3031",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3031",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3031",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3031",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3032",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3032; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3032",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 2.08e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3032",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 3.36e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3032",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 2.08e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3032",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 3.36e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3032",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 3.36e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3033",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3033; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3033",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 2.08e-9,
+  "invErr_deg": 1.34e-12
+ },
+ {
+  "crs": "EPSG:3033",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 5.96e-9,
+  "invErr_deg": 1.34e-12
+ },
+ {
+  "crs": "EPSG:3033",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 2.08e-9,
+  "invErr_deg": 1.34e-12
+ },
+ {
+  "crs": "EPSG:3033",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 5.96e-9,
+  "invErr_deg": 1.34e-12
+ },
+ {
+  "crs": "EPSG:3033",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 5.96e-9,
+  "invErr_deg": 1.34e-12
+ },
+ {
+  "crs": "EPSG:3412",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3412; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3412",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3412",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3412",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3412",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3412",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3976",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3976; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3976",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3976",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3976",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3976",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3976",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3409",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3409; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3409",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 0,
+  "invErr_deg": 2.13e-14
+ },
+ {
+  "crs": "EPSG:3409",
+  "form": "wkt2",
+  "status": "FAIL: Unsupported projection method: Lambert Azimuthal Equal Area (Spherical)",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3409",
+  "form": "projjson",
+  "status": "FAIL: Unsupported projection method: Lambert Azimuthal Equal Area (Spherical)",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3409",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 0,
+  "invErr_deg": 2.13e-14
+ },
+ {
+  "crs": "EPSG:3409",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 0,
+  "invErr_deg": 2.13e-14
+ },
+ {
+  "crs": "EPSG:6932",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:6932; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:6932",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 3.48e-8,
+  "invErr_deg": 3.13e-13
+ },
+ {
+  "crs": "EPSG:6932",
+  "form": "wkt2",
+  "status": "FAIL: Axis meridians require an outward-facing polar stereographic axis",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:6932",
+  "form": "projjson",
+  "status": "FAIL: Axis meridians require an outward-facing polar stereographic axis",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:6932",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 3.48e-8,
+  "invErr_deg": 3.13e-13
+ },
+ {
+  "crs": "EPSG:6932",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 3.48e-8,
+  "invErr_deg": 3.13e-13
+ },
+ {
+  "crs": "EPSG:5482",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:5482; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:5482",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 2.08e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:5482",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 4.66e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:5482",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 2.08e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:5482",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 4.66e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:5482",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 4.66e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32761",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:32761; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:32761",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32761",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32761",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32761",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32761",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "ESRI:102020",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: ESRI:102020; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "ESRI:102020",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 3.48e-8,
+  "invErr_deg": 3.13e-13
+ },
+ {
+  "crs": "ESRI:102020",
+  "form": "wkt2",
+  "status": "FAIL: Axis meridians require an outward-facing polar stereographic axis",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "ESRI:102020",
+  "form": "projjson",
+  "status": "FAIL: Axis meridians require an outward-facing polar stereographic axis",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "ESRI:102020",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 3.48e-8,
+  "invErr_deg": 3.13e-13
+ },
+ {
+  "crs": "ESRI:102020",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 3.48e-8,
+  "invErr_deg": 3.13e-13
+ },
+ {
+  "crs": "EPSG:3413",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3413; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3413",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3413",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3413",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 2.33e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3413",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3413",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3995",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3995; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3995",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3995",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3995",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3995",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3995",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 1.32e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3411",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:3411; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:3411",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3411",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 1.92e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3411",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 1.04e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3411",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 1.92e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:3411",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 1.92e-9,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:6931",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:6931; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:6931",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 0,
+  "invErr_deg": 1.85e-13
+ },
+ {
+  "crs": "EPSG:6931",
+  "form": "wkt2",
+  "status": "FAIL: Axis meridians require an outward-facing polar stereographic axis",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:6931",
+  "form": "projjson",
+  "status": "FAIL: Axis meridians require an outward-facing polar stereographic axis",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:6931",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 0,
+  "invErr_deg": 1.85e-13
+ },
+ {
+  "crs": "EPSG:6931",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 0,
+  "invErr_deg": 1.85e-13
+ },
+ {
+  "crs": "EPSG:32661",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: EPSG:32661; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "EPSG:32661",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32661",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32661",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32661",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "EPSG:32661",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 9.31e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "ESRI:102021",
+  "form": "id",
+  "status": "FAIL: Unsupported CRS definition: ESRI:102021; resolve it first",
+  "maxErr_m": null,
+  "invErr_deg": null
+ },
+ {
+  "crs": "ESRI:102021",
+  "form": "proj4",
+  "status": "ok",
+  "maxErr_m": 4.66e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "ESRI:102021",
+  "form": "wkt2",
+  "status": "ok",
+  "maxErr_m": 4.66e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "ESRI:102021",
+  "form": "projjson",
+  "status": "ok",
+  "maxErr_m": 4.66e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "ESRI:102021",
+  "form": "wkt1_esri",
+  "status": "ok",
+  "maxErr_m": 4.66e-10,
+  "invErr_deg": 1.13e-11
+ },
+ {
+  "crs": "ESRI:102021",
+  "form": "wkt1_gdal",
+  "status": "ok",
+  "maxErr_m": 4.66e-10,
+  "invErr_deg": 1.13e-11
+ }
+]

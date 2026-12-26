@@ -1,0 +1,138 @@
+[
+ {
+  "name": "antarctica-ne110m",
+  "description": "Natural Earth 1:110m Antarctica, closed along -90 (pole vertices)",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "antarctica-ne110m.geojson",
+  "geographicClip": true,
+  "center": [
+   0,
+   -90
+  ],
+  "zoom": 1.9,
+  "resolution": 72
+ },
+ {
+  "name": "ring-60s-no-pole-vertices",
+  "description": "Ring at 60 S, 1 degree steps, no pole vertices",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "ring-60s-no-pole-vertices.geojson",
+  "geographicClip": {
+   "enclosedPole": "south"
+  },
+  "center": [
+   0,
+   -90
+  ],
+  "zoom": 1.9,
+  "resolution": 72
+ },
+ {
+  "name": "cap-60s-360-steps",
+  "description": "Cap south of 60 S: corners at +-180, steps of exactly 360 degrees along 60 S and -90",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "cap-60s-360-steps.geojson",
+  "geographicClip": true,
+  "center": [
+   0,
+   -90
+  ],
+  "zoom": 1.9,
+  "resolution": 72
+ },
+ {
+  "name": "band-60s-70s-360-steps",
+  "description": "Band 60 S to 70 S as one ring with steps of exactly 360 degrees, no pole vertices",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "band-60s-70s-360-steps.geojson",
+  "geographicClip": true,
+  "center": [
+   0,
+   -90
+  ],
+  "zoom": 1.9,
+  "resolution": 72
+ },
+ {
+  "name": "sector-across-180-to-pole",
+  "description": "Sector 160 E to 160 W, 70 S to the pole (pole vertices, short pole edge)",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "sector-across-180-to-pole.geojson",
+  "geographicClip": true,
+  "center": [
+   180,
+   -80
+  ],
+  "zoom": 2.8,
+  "resolution": 72
+ },
+ {
+  "name": "ross-sea-across-180",
+  "description": "Natural Earth 1:10m Ross Sea joined into one ring across 180",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "ross-sea-across-180.geojson",
+  "geographicClip": true,
+  "center": [
+   180,
+   -78
+  ],
+  "zoom": 3.2,
+  "resolution": 72
+ },
+ {
+  "name": "annulus-60s-hole-70s",
+  "description": "Ring at 60 S with a hole at 70 S, no pole vertices",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "annulus-60s-hole-70s.geojson",
+  "geographicClip": {
+   "enclosedPole": "south"
+  },
+  "center": [
+   0,
+   -90
+  ],
+  "zoom": 1.9,
+  "resolution": 72
+ },
+ {
+  "name": "arctic-ring-70n",
+  "description": "Ring at 70 N, 1 degree steps, no pole vertices, EPSG:3413 view",
+  "crs": "+proj=stere +lat_0=90 +lat_ts=70 +lon_0=-45 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "arctic-ring-70n.geojson",
+  "geographicClip": {
+   "enclosedPole": "north"
+  },
+  "center": [
+   0,
+   90
+  ],
+  "zoom": 1.9,
+  "resolution": 72
+ },
+ {
+  "name": "ross-sea-equal-earth",
+  "description": "Ross Sea ring across 180 in Equal Earth (lon_0=0), seam at 180",
+  "crs": "+proj=eqearth +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "ross-sea-equal-earth.geojson",
+  "geographicClip": true,
+  "center": [
+   0,
+   -55
+  ],
+  "zoom": 0.7,
+  "resolution": 72
+ },
+ {
+  "name": "track-across-180",
+  "description": "LineString McMurdo to Cape Colbeck across 180",
+  "crs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "file": "track-across-180.geojson",
+  "geographicClip": true,
+  "center": [
+   180,
+   -79
+  ],
+  "zoom": 3.6,
+  "resolution": 72
+ }
+]
