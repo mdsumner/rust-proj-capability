@@ -1,7 +1,7 @@
 [
  {
   "name": "nsidc-grid-in-3031",
-  "description": "3412 full grid (7900 x 8300 km) in an EPSG:3031 view",
+  "description": "EPSG:3976 full grid (7900 x 8300 km) in an EPSG:3031 view",
   "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "viewCrs": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "bounds": [
@@ -18,7 +18,7 @@
  },
  {
   "name": "nsidc-grid-in-laea",
-  "description": "3412 full grid in a south polar LAEA view",
+  "description": "EPSG:3976 full grid in a south polar LAEA view",
   "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "viewCrs": "+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "bounds": [
@@ -35,7 +35,7 @@
  },
  {
   "name": "nsidc-1600km-in-laea",
-  "description": "3412 tile 1600 km (Ross Sea) in a south polar LAEA view",
+  "description": "EPSG:3976 tile 1600 km (Ross Sea) in a south polar LAEA view",
   "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "viewCrs": "+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "bounds": [
@@ -52,7 +52,7 @@
  },
  {
   "name": "nsidc-400km-in-laea",
-  "description": "3412 tile 400 km (Ross Sea) in a south polar LAEA view",
+  "description": "EPSG:3976 tile 400 km (Ross Sea) in a south polar LAEA view",
   "sourceCrs": "+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "viewCrs": "+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
   "bounds": [

@@ -48,10 +48,10 @@ so the black cell lines of the image should lie on them. Each image shows `resol
 
 | case | description | bend | one-quad error | error, image filling 600 px | warning at resolution 0 |
 |---|---|---|---|---|---|
-| [nsidc-grid-in-3031](rasters/compare/nsidc-grid-in-3031.png) | 3412 full grid (7900 x 8300 km) in an EPSG:3031 view | 0.0000 | 0.0 km | 0.0 px | not shown |
-| [nsidc-grid-in-laea](rasters/compare/nsidc-grid-in-laea.png) | 3412 full grid in a south polar LAEA view | 0.0173 | 224.0 km | 17.7 px | shown |
-| [nsidc-1600km-in-laea](rasters/compare/nsidc-1600km-in-laea.png) | 3412 tile 1600 km (Ross Sea) in a south polar LAEA view | 0.0048 | 11.6 km | 4.3 px | not shown |
-| [nsidc-400km-in-laea](rasters/compare/nsidc-400km-in-laea.png) | 3412 tile 400 km (Ross Sea) in a south polar LAEA view | 0.0012 | 0.7 km | 1.0 px | not shown |
+| [nsidc-grid-in-3031](rasters/compare/nsidc-grid-in-3031.png) | EPSG:3976 full grid (7900 x 8300 km) in an EPSG:3031 view | 0.0000 | 0.0 km | 0.0 px | not shown |
+| [nsidc-grid-in-laea](rasters/compare/nsidc-grid-in-laea.png) | EPSG:3976 full grid in a south polar LAEA view | 0.0173 | 224.0 km | 17.7 px | shown |
+| [nsidc-1600km-in-laea](rasters/compare/nsidc-1600km-in-laea.png) | EPSG:3976 tile 1600 km (Ross Sea) in a south polar LAEA view | 0.0048 | 11.6 km | 4.3 px | not shown |
+| [nsidc-400km-in-laea](rasters/compare/nsidc-400km-in-laea.png) | EPSG:3976 tile 400 km (Ross Sea) in a south polar LAEA view | 0.0012 | 0.7 km | 1.0 px | not shown |
 | [lonlat-cap-in-3031](rasters/compare/lonlat-cap-in-3031.png) | Longitude/latitude grid -180..180, -90..-60 in an EPSG:3031 view | 2.0000 | 6666.3 km | 1697.1 px | shown |
 | [lonlat-10x5deg-in-3031](rasters/compare/lonlat-10x5deg-in-3031.png) | Longitude/latitude tile 160..170 E, 75..70 S in an EPSG:3031 view | 0.0387 | 25.0 km | 32.9 px | shown |
 | [lonlat-1x1deg-in-3031](rasters/compare/lonlat-1x1deg-in-3031.png) | Longitude/latitude tile 166..167 E, 78..77 S in an EPSG:3031 view | 0.0043 | 0.5 km | 3.6 px | not shown |
@@ -64,13 +64,24 @@ is within 20 percent of the true largest error. With a fixed fraction of 0.005, 
 and the error in pixels grows as the view zooms in past the image size.
 In `lonlat-cap-in-3031` at `resolution: 0` the image is not drawn (two corners are the pole).
 
+`resolution: 72` does not remove the error for longitude/latitude tiles. It splits the image in steps of
+360 / 72 = 5 degrees, so `lonlat-10x5deg-in-3031` becomes 2 x 1 cells: the black lines are visibly off the
+red ones, by up to about 10 px in the image shown (12 km, computed for a 2 x 1 mesh with pyproj), and
+nothing warns, because the check runs only without a `resolution`. `lonlat-1x1deg-in-3031` is smaller than
+one step, so it stays one quad with the same largest error, 0.5 km (split along the other diagonal, so the
+two images differ slightly).
+
+The `nsidc-*` cases use the NSIDC south polar grid extent on WGS 84, which is EPSG:3976. EPSG:3412 is the
+same projection on the Hughes 1980 ellipsoid; the two differ by about 34 m at 75 S.
+
 ## CRS loading and placement
 
 `crs/results.md`: 16 polar CRSs, each given as an identifier, a PROJ string, WKT2 (2019), PROJJSON,
 ESRI WKT1 and GDAL WKT1 (all from pyproj 3.x / PROJ), loaded with `projectionEngine.getCRS` from
 `@math.gl/geospatial/projection` 5.0.7, which `CustomProjectionView` and layer `coordinateSystem` use.
 "ok" means the forward conversion of 40 points (latitudes 50 to 89.5, every 45 degrees of longitude)
-is within 1 cm of pyproj and the inverse within 1e-7 degrees. No loaded CRS placed points in the wrong place.
+is within 1 cm of pyproj and the inverse within 1e-7 degrees (at latitude 89.5 only the inverse latitude
+is checked, not the longitude). No loaded CRS placed points in the wrong place.
 
 Load failures:
 

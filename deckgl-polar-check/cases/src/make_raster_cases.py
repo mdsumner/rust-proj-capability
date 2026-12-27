@@ -17,18 +17,19 @@ for k in range(0, N + 1, 64):
 im.save('rasters/checker.png')
 
 S3031 = '+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs'
-S3412 = '+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs'
+# The NSIDC south polar grid on WGS 84. EPSG:3412 is the same projection on the Hughes 1980 ellipsoid.
+S3976 = '+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs'
 LAEA_S = '+proj=laea +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs'
 UTM58S = '+proj=utm +zone=58 +south +datum=WGS84 +units=m +no_defs'
 LL = 'EPSG:4326'
 
-def tile3412(x0, y0, size):
+def tile3976(x0, y0, size):
     return [x0, y0, x0 + size, y0 + size]
 cases = [
- ('nsidc-grid-in-3031', '3412 full grid (7900 x 8300 km) in an EPSG:3031 view', S3412, S3031, [-3950000, -3950000, 3950000, 4350000]),
- ('nsidc-grid-in-laea', '3412 full grid in a south polar LAEA view', S3412, LAEA_S, [-3950000, -3950000, 3950000, 4350000]),
- ('nsidc-1600km-in-laea', '3412 tile 1600 km (Ross Sea) in a south polar LAEA view', S3412, LAEA_S, tile3412(-800000, -2000000, 1600000)),
- ('nsidc-400km-in-laea', '3412 tile 400 km (Ross Sea) in a south polar LAEA view', S3412, LAEA_S, tile3412(-200000, -1400000, 400000)),
+ ('nsidc-grid-in-3031', 'EPSG:3976 full grid (7900 x 8300 km) in an EPSG:3031 view', S3976, S3031, [-3950000, -3950000, 3950000, 4350000]),
+ ('nsidc-grid-in-laea', 'EPSG:3976 full grid in a south polar LAEA view', S3976, LAEA_S, [-3950000, -3950000, 3950000, 4350000]),
+ ('nsidc-1600km-in-laea', 'EPSG:3976 tile 1600 km (Ross Sea) in a south polar LAEA view', S3976, LAEA_S, tile3976(-800000, -2000000, 1600000)),
+ ('nsidc-400km-in-laea', 'EPSG:3976 tile 400 km (Ross Sea) in a south polar LAEA view', S3976, LAEA_S, tile3976(-200000, -1400000, 400000)),
  ('lonlat-cap-in-3031', 'Longitude/latitude grid -180..180, -90..-60 in an EPSG:3031 view', LL, S3031, [-180, -90, 180, -60]),
  ('lonlat-10x5deg-in-3031', 'Longitude/latitude tile 160..170 E, 75..70 S in an EPSG:3031 view', LL, S3031, [160, -75, 170, -70]),
  ('lonlat-1x1deg-in-3031', 'Longitude/latitude tile 166..167 E, 78..77 S in an EPSG:3031 view', LL, S3031, [166, -78, 167, -77]),

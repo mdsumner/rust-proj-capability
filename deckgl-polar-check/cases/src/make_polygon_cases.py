@@ -20,7 +20,7 @@ cases = [
  ('ross-sea-across-180', 'Natural Earth 1:10m Ross Sea joined into one ring across 180', S3031, ross, True, [180,-78], 3.2),
  ('annulus-60s-hole-70s', 'Ring at 60 S with a hole at 70 S, no pole vertices', S3031, {'type':'Polygon','coordinates':[ring(-60), ring(-70)[::-1]]}, {'enclosedPole':'south'}, [0,-90], 1.9),
  ('arctic-ring-70n', 'Ring at 70 N, 1 degree steps, no pole vertices, EPSG:3413 view', S3413, {'type':'Polygon','coordinates':[ring(70)]}, {'enclosedPole':'north'}, [0,90], 1.9),
- ('ross-sea-equal-earth', 'Ross Sea ring across 180 in Equal Earth (lon_0=0), seam at 180', EQE, ross, True, [180,-70], 1.6),
+ ('ross-sea-equal-earth', 'Ross Sea ring across 180 in Equal Earth (lon_0=0), seam at 180', EQE, ross, True, [0,-55], 0.7),
  ('track-across-180', 'LineString McMurdo to Cape Colbeck across 180', S3031, {'type':'LineString','coordinates':[[166.67,-77.6],[172,-77.9],[178,-78.1],[-176,-78.3],[-170,-78.4],[-164.2,-78.5],[-158,-77.2]]}, True, [180,-79], 3.6),
 ]
 index = []
