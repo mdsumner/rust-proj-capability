@@ -118,6 +118,14 @@ The short version: if you're used to `sf` or `pyproj`, `proj` gives you the
 same engine with fewer conveniences. The pure-Rust crates give you
 portability in exchange for part of the engine.
 
+It also works the other way round: a Rust crate can be used from R.
+[`rgeodesy`](https://github.com/hypertidy/rgeodesy) (very early) wraps
+`geodesy` 0.15 with extendr. `geod_apply("utm zone=55", x, y)` and `geod_xy()`
+take vectors in and give columns back, `inv = TRUE` runs the inverse, and
+`geod_validate()` checks a pipeline before you run it. It inherits the
+`geodesy` column's capability: you write the pipeline yourself, and nothing
+resolves EPSG codes or WKT.
+
 ## Headline findings
 
 - **The datum step is the largest gap, and binding to WGS84 only partly
