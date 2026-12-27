@@ -70,6 +70,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0 mm | <0.001 mm | -3.701305, 40.398819 |  |  |
 | xeibe-reproject | exact | 0 mm | 0 mm | -3.701305, 40.398819 |  | ED50 to WGS 84 (28) |
 | terrio-crs+fallback | exact | 0 mm | <0.001 mm | -3.701305, 40.398819 |  |  |
+| projicio | exact | 0 mm | 0 mm | -3.701305, 40.398819 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

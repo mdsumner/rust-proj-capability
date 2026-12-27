@@ -39,3 +39,4 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | refuse |  |  |  | dst: coordinate reference system: unknown EPSG code 99999 |  |
 | xeibe-reproject | refuse |  |  |  | dst: EPSG:99999 has no definition in the CRS table |  |
 | terrio-crs+fallback | refuse |  |  |  | dst: coordinate reference system: unknown EPSG code 99999 |  |
+| projicio | refuse |  |  |  | CRS EPSG:99999 is not in the registry |  |

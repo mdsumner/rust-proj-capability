@@ -62,6 +62,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | OFF | 15.15 km | 14.79 km | 11140072.073, -6179576.358 |  |  |
 | xeibe-reproject | OFF | 4.27 km | 4.136 km | 11135869.680, -6161570.060 | read as a CRS, as with +type=crs (a bare PROJ string is an operation, as in PROJ) |  |
 | terrio-crs+fallback | OFF | 15.15 km | 14.79 km | 11140072.073, -6179576.358 |  |  |
+| projicio | exact | 0 mm | 0 mm | 11139011.780, -6164461.280 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

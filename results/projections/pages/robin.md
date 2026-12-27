@@ -20,10 +20,12 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 |---|---|---|---|---|---|---|---|---|---|
 | proj4rs | 0.2.1 | -- (known) | Projection not found | | | | | | |
 | proj4rs-main | git main | exact | 0 |  | 0 |  |  |  |  |
-| proj4rs-wasm | git d036e37 2026-11-16 | exact | 0 |  | 0 |  |  |  |  |
+| proj4rs-wasm | git e50d703 2026-12-18 | exact | 0 |  | 0 |  |  |  |  |
 | proj-core | 0.12.0 | -- | geographic: unsupported CRS semantics: PROJ geographic CRS definition uses unsupported PROJ parameter `+r`: custom ellipsoid parameters are not supported; use a supported +ellps value | | | | | | |
 | wbprojection | 0.3.3 | OFF 1,304 km | 1,304 km | [-180, -90] | 16 deg | [-150, -60] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | 0 |  | 0 |  |  |  |  |
+| projicio | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
+| projicio-wasm | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'robin' not found: robin R=6371000 | | | | | | |
 | proj4js | 2.22.0 | OFF 1.698 m | 1.698 m | [-180, -30] | 3.2e-06 deg | [-180, -30] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | exact | <1 nm | [-180, -90] | 2.5e-14 deg | [-150, -30] |  |  |  |

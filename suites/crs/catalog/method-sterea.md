@@ -71,6 +71,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | <0.001 mm | <0.001 mm | 128383.474527, 445698.804306 |  |  |
 | xeibe-reproject | -- |  |  |  | transform: unknown: its datum "Unknown based on Bessel 1841 ellipsoid" is unknown, so it can't be converted to another datum (a shift of zero is not assumed): give the CRS as an EPSG code, or say its datum (+datum= or +towgs84= in a PROJ st |  |
 | terrio-crs+fallback | exact | <0.001 mm | <0.001 mm | 128383.474527, 445698.804306 |  |  |
+| projicio | exact | 0 mm | <0.001 mm | 128383.474527, 445698.804306 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

@@ -64,6 +64,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0.244 mm | 0.244 mm | 0.014993, 54.277855 |  |  |
 | xeibe-reproject | exact | 0.244 mm | 0.244 mm | 0.014993, 54.277855 |  | Inverse of NTF (Paris) to WGS 84 (1) |
 | terrio-crs+fallback | exact | 0.244 mm | 0.244 mm | 0.014993, 54.277855 |  |  |
+| projicio | exact | <0.001 mm | <0.001 mm | 0.014993, 54.277855 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

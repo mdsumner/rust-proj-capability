@@ -64,6 +64,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | <0.001 mm | 0 mm | 146.999999, -42.000003, 0.000934 |  |  |
 | xeibe-reproject | exact | 0 mm | 0 mm | 146.999999, -42.000003, 0.000934, 2025 |  | Conversion from ITRF2014 (geog3D) to ITRF2014 (geocentric) + ITRF2014 to GDA2020 (1) + Conversion from GDA2020 (geocentric) to GDA2020 (geog3D) |
 | terrio-crs+fallback | exact | <0.001 mm | 0 mm | 146.999999, -42.000003, 0.000934 |  |  |
+| projicio | exact | 0 mm | 0 mm | 146.999999, -42.000003, 0.000934 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

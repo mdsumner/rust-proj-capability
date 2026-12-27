@@ -74,3 +74,4 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0 mm | 0 mm | 0 mm | 16363965.147, -5160979.444 |  |  |
 | xeibe-reproject | exact | 0 mm | 0 mm | 0 mm | 16363965.147, -5160979.444 |  | Popular Visualisation Pseudo-Mercator |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 0 mm | 16363965.147, -5160979.444 |  |  |
+| projicio | exact | 0 mm | 0 mm | 0 mm | 16363965.147, -5160979.444 |  |  |

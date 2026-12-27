@@ -39,6 +39,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | refuse |  |  |  | dst: coordinate reference system: merc: lat_ts must be less than 90&#176; |  |
 | xeibe-reproject | refuse |  |  |  | dst: invalid PROJ string: Mercator (variant B): the standard parallel must be within &#177;90&#176;; read as a CRS, as with +type=crs (a bare PROJ string is an operation, as in PROJ) |  |
 | terrio-crs+fallback | refuse |  |  |  | dst: coordinate reference system: merc: lat_ts must be less than 90&#176; |  |
+| projicio | refuse |  |  |  | cannot run unknown: merc: &#124;lat_ts&#124; should be < 90 degrees |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

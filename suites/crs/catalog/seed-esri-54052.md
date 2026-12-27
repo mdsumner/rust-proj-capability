@@ -64,6 +64,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0 mm | 0 mm | 16168031.516, -4674913.235 |  |  |
 | xeibe-reproject | -- |  |  |  | dst: ESRI:54052: an ESRI code of a CRS EPSG doesn't define is not supported |  |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 16168031.516, -4674913.235 |  |  |
+| projicio | exact | 0 mm | 0 mm | 16168031.516, -4674913.235 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

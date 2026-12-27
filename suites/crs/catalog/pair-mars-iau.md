@@ -64,6 +64,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0 mm | 0 mm | 8144343.440, -272663.608607 |  |  |
 | xeibe-reproject | -- |  |  |  | src: IAU_2015:49900: a code of IAU_2015 is not supported |  |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 8144343.440, -272663.608607 |  |  |
+| projicio | exact | <0.001 mm | 0 mm | 8144343.440, -272663.608607 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

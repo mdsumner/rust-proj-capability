@@ -57,6 +57,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | refuse |  |  |  | coordinate reference system: cannot transform (-33, 42) |  |
 | xeibe-reproject | refuse |  |  |  | outside the projection's domain; read as a CRS, as with +type=crs (a bare PROJ string is an operation, as in PROJ) |  |
 | terrio-crs+fallback | refuse |  |  |  | coordinate reference system: cannot transform (-33, 42) |  |
+| projicio | refuse |  |  |  | coordinate outside the projection domain (CoordTransfmOutsideProjectionDomain) |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

@@ -62,6 +62,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0 mm | <0.001 mm | 2660739.633, 5988279.997 |  |  |
 | xeibe-reproject | -- |  |  |  | transform: unknown: its datum "Unknown based on International 1924 (Hayford 1909, 1910) ellipsoid" is unknown, so it can't be converted to another datum (a shift of zero is not assumed): give the CRS as an EPSG code, or say its datum (+datu |  |
 | terrio-crs+fallback | exact | 0 mm | <0.001 mm | 2660739.633, 5988279.997 |  |  |
+| projicio | exact | 0 mm | <0.001 mm | 2660739.633, 5988279.997 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

@@ -71,6 +71,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | <0.001 mm | <0.001 mm | -100.000416, 39.999997 |  |  |
 | xeibe-reproject | exact | 0.103 mm | 0.103 mm | -100.000416, 39.999997 |  | NAD27 to WGS 84 (6) + Inverse of NAD83 to WGS 84 (1) |
 | terrio-crs+fallback | exact | <0.001 mm | <0.001 mm | -100.000416, 39.999997 |  |  |
+| projicio | exact | 0 mm | 0.103 mm | -100.000416, 39.999997 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

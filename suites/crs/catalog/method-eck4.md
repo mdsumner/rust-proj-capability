@@ -62,6 +62,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | -- |  |  |  | dst: coordinate reference system: unsupported projection: +proj=eck4; enable the wbprojection-fallback feature |  |
 | xeibe-reproject | exact | 0 mm | 0 mm | 12339642.488, -5231671.232 | read as a CRS, as with +type=crs (a bare PROJ string is an operation, as in PROJ) |  |
 | terrio-crs+fallback | exact | <0.001 mm | <0.001 mm | 12339642.488, -5231671.232 |  |  |
+| projicio | exact | 0 mm | 0 mm | 12339642.488, -5231671.232 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

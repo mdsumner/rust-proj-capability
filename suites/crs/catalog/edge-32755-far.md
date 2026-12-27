@@ -64,6 +64,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0 mm | 0 mm | 2825454.156, 4953259.648 |  |  |
 | xeibe-reproject | exact | <0.001 mm | <0.001 mm | 2825454.156, 4953259.648 |  |  |
 | terrio-crs+fallback | exact | 0 mm | 0 mm | 2825454.156, 4953259.648 |  |  |
+| projicio | exact | <0.001 mm | <0.001 mm | 2825454.156, 4953259.648 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

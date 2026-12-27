@@ -20,10 +20,12 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 |---|---|---|---|---|---|---|---|---|---|
 | proj4rs | 0.2.1 | -- (known) | Projection not found | | | | | | |
 | proj4rs-main | git main | close (known) | 0 |  | 6.6e-06 deg | [-180, -90] |  |  |  |
-| proj4rs-wasm | git d036e37 2026-11-16 | close (known) | 0 |  | 6.6e-06 deg | [-180, -90] |  |  |  |
+| proj4rs-wasm | git e50d703 2026-12-18 | close (known) | 0 |  | 6.6e-06 deg | [-180, -90] |  |  |  |
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: eqearth | | | | | | |
 | wbprojection | 0.3.3 | close | <1 nm | [-150, -60] | 1e-07 deg | [-180, 90] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | close | 0 |  | 6.6e-06 deg | [-180, -90] |  |  |  |
+| projicio | 0.2.1 | close | 0 |  | 5.5e-08 deg | [-180, -90] |  |  |  |
+| projicio-wasm | 0.2.1 | close | 0 |  | 5.5e-08 deg | [-180, -90] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'eqearth' not found: eqearth ellps=WGS84 | | | | | | |
 | proj4js | 2.22.0 | close | <1 nm | [-180, -90] | 6.6e-06 deg | [-180, -90] |  |  |  |
 | math.gl | 5.0.0-alpha.18 | gaps | <1 nm | [-180, -60] | 1.2e-08 deg | [-180, -30] |  | 26 |  |

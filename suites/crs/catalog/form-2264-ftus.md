@@ -71,6 +71,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | <0.001 mm | 0 mm | 2000000.000, 636902.680782 |  |  |
 | xeibe-reproject | exact | <0.001 mm | <0.001 mm | 2000000.000, 636902.680782 |  | Inverse of NAD83 to WGS 84 (1) + SPCS83 North Carolina zone (US survey foot) |
 | terrio-crs+fallback | exact | <0.001 mm | 0 mm | 2000000.000, 636902.680782 |  |  |
+| projicio | close | 815 mm | 817 mm | 2000000.805, 636900.130863 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 

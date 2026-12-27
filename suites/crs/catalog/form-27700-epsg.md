@@ -71,6 +71,7 @@ Candidates are described in [engines/rust-crs/README.md](../../../engines/rust-c
 | terrio-crs | exact | 0.727 mm | 0.728 mm | 434039.457289, 289239.280365 |  |  |
 | xeibe-reproject | exact | 0 mm | 0 mm | 434039.457286, 289239.281093 |  | Inverse of OSGB36 to WGS 84 (6) + British National Grid |
 | terrio-crs+fallback | exact | 0.727 mm | 0.728 mm | 434039.457289, 289239.280365 |  |  |
+| projicio | exact | <0.001 mm | 0 mm | 434039.457286, 289239.281093 |  |  |
 
 Destination definitions actually handed to candidates, where they differ from the input:
 
