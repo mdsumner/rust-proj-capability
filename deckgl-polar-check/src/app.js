@@ -21,7 +21,7 @@ const clip = q.get('clip') === '1';
 const want = new Set((q.get('layers') || 'land,shelves,ross,ross102020,seaice,grat,stations,track').split(','));
 
 const ESRI_102020 = await (await fetch('data/esri102020.prj')).text();
-const NSIDC_3412 =
+const NSIDC_3976 =
   '+proj=stere +lat_0=-90 +lat_ts=-70 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs';
 
 const get = f => fetch(`data/${f}`).then(r => r.json());
@@ -82,8 +82,8 @@ const layers = [];
 if (want.has('seaice')) {
   layers.push(
     new BitmapLayer({
-      id: 'seaice-3412',
-      coordinateSystem: NSIDC_3412,
+      id: 'seaice-3976',
+      coordinateSystem: NSIDC_3976,
       bounds: [-3950000, -3950000, 3950000, 4350000],
       image: 'data/seaice.png'
     })

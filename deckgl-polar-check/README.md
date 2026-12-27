@@ -14,7 +14,7 @@ run against deck.gl 10.0.0 and visgl/deck.gl#11907 + #11908. See `cases/README.m
 - Natural Earth 10m Ross Sea, joined into one ring across 180 (`data/ross_joined.json`), and the
   Natural Earth (split at 180) version in [ESRI:102020](https://spatialreference.org/ref/esri/102020/)
   metres (`data/ross_102020.json`) with the ESRI WKT1 text (`data/esri102020.prj`).
-- AMSR2 ASI sea ice concentration, 2026-12-24, 6.25 km, [EPSG:3412](https://spatialreference.org/ref/epsg/3412/)
+- AMSR2 ASI sea ice concentration, 2026-12-24, 6.25 km, [EPSG:3976](https://spatialreference.org/ref/epsg/3976/)
   (University of Bremen, https://data.seaice.uni-bremen.de/; Spreen, Kaleschke and Heygster 2008,
   doi:10.1029/2005JC003384), rendered to `data/seaice.png` (15-100 percent). Bounds -3950000 -3950000 3950000 4350000.
 
@@ -27,7 +27,7 @@ run against deck.gl 10.0.0 and visgl/deck.gl#11907 + #11908. See `cases/README.m
   10.0.0 resolution 0, 10.0.0 resolution 72, #11386 resolution 72 with `_geographicClip: true`.
 - `figures/fig2-60S-ring.png`: 60 S ring with no pole vertices. 10.0.0 resolution 0, 10.0.0 resolution 72,
   #11386 resolution 72 with `_geographicClip: {enclosedPole: 'south'}`.
-- `figures/fig3-raster-3412-in-laea.png`: EPSG:3412 raster in a south polar LAEA view, resolution 0 and 72.
+- `figures/fig3-raster-3976-in-laea.png`: EPSG:3976 raster in a south polar LAEA view, resolution 0 and 72.
 
 ## Run
 
@@ -64,5 +64,5 @@ node src/drag.cjs "http://localhost:8765/npm.html?res=0&zoom=3&lon=0&lat=-75" ou
 
 ## Raster offset numbers
 
-McMurdo 104 km and Rothera 189 km: EPSG:3412 to LAEA exactly (pyproj), compared with linear
-interpolation inside the two triangles of the EPSG:3412 bounds quad (the `resolution: 0` mesh).
+McMurdo 104 km and Rothera 189 km: EPSG:3976 to LAEA exactly (pyproj), compared with linear
+interpolation inside the two triangles of the EPSG:3976 bounds quad (the `resolution: 0` mesh).

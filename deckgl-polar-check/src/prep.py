@@ -46,7 +46,7 @@ json.dump({'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'proper
            'geometry': {'type': 'MultiPolygon', 'coordinates': pc}}]}, open('data/ross_102020.json', 'w'))
 open('data/esri102020.prj', 'w').write(CRS('ESRI:102020').to_wkt(WktVersion.WKT1_ESRI))
 
-# Sea ice concentration (EPSG:3412, bounds -3950000 -3950000 3950000 4350000) to RGBA PNG, 15-100 percent
+# Sea ice concentration (EPSG:3976, bounds -3950000 -3950000 3950000 4350000) to RGBA PNG, 15-100 percent
 a = rasterio.open('data/asi-AMSR2-s6250-20261224-v5.4.tif').read(1)
 ice = (a >= 15) & (a <= 100)
 v = a.astype(np.float32) / 100
