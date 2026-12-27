@@ -98,8 +98,9 @@ As of 2026-10-21, 54 projection setups:
   round trip and from ports that agree with each other against it. Each has
   a status from suspected to fixed; none has been sent to PROJ yet. Fixes
   are drafted for two ellipsoidal ortho inverse failures (with k_0 or alpha,
-  and at a visible pole); moll's forward x at the poles, 112.5 m instead of
-  0, is confirmed.
+  and at a visible pole). Two are confirmed: moll's forward x at the poles is
+  112.5 m instead of 0, and wintri without `lat_1` uses a different default
+  as a CRS (0) than as an operation (about 50.46 deg).
 
 ## How it runs
 
