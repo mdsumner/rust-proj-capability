@@ -2,8 +2,8 @@
 
 | directory | suite | engines |
 |---|---|---|
-| [rust-crs](rust-crs/README.md) | [CRS](../suites/crs/README.md) | proj, proj-sys, proj4rs, crs-definitions, geodesy, miniproj, proj-core, wbprojection, as of the original study; terrio-crs (native and with its fallback) added 2026-10-25; projicio added 2026-12-09 |
-| `rust-projections` | [projections](../suites/projections/README.md) | proj4rs (crates.io release), proj4rs-main (git main, pinned in Cargo.lock), proj-core, wbprojection, terrio-crs (with `wbprojection-fallback`), projicio (`ProjPipeline` on the bare string), geodesy |
+| [rust-crs](rust-crs/README.md) | [CRS](../suites/crs/README.md) | proj, proj-sys, proj4rs, crs-definitions, geodesy, miniproj, proj-core, wbprojection, as of the original study; terrio-crs (native and with its fallback) added 2026-10-25; xeibe-reproject added 2026-11-05; projicio added 2026-12-09 |
+| `rust-projections` | [projections](../suites/projections/README.md) | proj4rs (crates.io release), proj4rs-main (git main, pinned in Cargo.lock), proj-core, wbprojection, terrio-crs (with `wbprojection-fallback`), xeibe-reproject, projicio (`ProjPipeline` on the bare string), geodesy |
 | `js` | [projections](../suites/projections/README.md) | proj4js (npm `proj4`), math.gl (`@math.gl/projection`, the deck.gl v10 path), proj4rs-wasm (proj4rs main built for Node by `build-proj4rs-wasm.sh`), projicio-wasm (projicio-core's `ProjPipeline` built for Node from [projicio-wasm](projicio-wasm/) by `build-projicio-wasm.sh`) |
 
 An engine adapter only computes. It is handed the same inputs as every other
