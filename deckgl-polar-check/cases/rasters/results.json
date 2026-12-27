@@ -1,0 +1,152 @@
+[
+ {
+  "case": "nsidc-grid-in-3031",
+  "resolution": 0,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-grid-in-3031",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-grid-in-laea",
+  "resolution": 0,
+  "warned": true,
+  "warnings": [
+   "deck: raster: the view projection bends this image, but only its corners are projected. Set `resolution` on the view or `_projectionTolerance` on the layer."
+  ],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-grid-in-laea",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-1600km-in-laea",
+  "resolution": 0,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-1600km-in-laea",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-400km-in-laea",
+  "resolution": 0,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "nsidc-400km-in-laea",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "lonlat-cap-in-3031",
+  "resolution": 0,
+  "warned": true,
+  "warnings": [
+   "deck: raster: the view projection bends this image, but only its corners are projected. Set `resolution` on the view or `_projectionTolerance` on the layer."
+  ],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "lonlat-cap-in-3031",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "lonlat-10x5deg-in-3031",
+  "resolution": 0,
+  "warned": true,
+  "warnings": [
+   "deck: raster: the view projection bends this image, but only its corners are projected. Set `resolution` on the view or `_projectionTolerance` on the layer."
+  ],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "lonlat-10x5deg-in-3031",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "lonlat-1x1deg-in-3031",
+  "resolution": 0,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "lonlat-1x1deg-in-3031",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "utm58s-100km-in-3031",
+  "resolution": 0,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "utm58s-100km-in-3031",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "3031-tile-in-3031",
+  "resolution": 0,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ },
+ {
+  "case": "3031-tile-in-3031",
+  "resolution": 72,
+  "warned": false,
+  "warnings": [],
+  "errors": [],
+  "timeout": false
+ }
+]

@@ -3,6 +3,11 @@
 Date: 2026-12-25. Tested deck.gl 10.0.0 (npm) and visgl/deck.gl#11386 at 14939b8.
 Context: visgl/deck.gl#10739.
 
+## Cases (2026-12-26)
+
+`cases/` holds small polar and antimeridian cases (polygons, paths, rasters in another CRS, CRS loading)
+run against deck.gl 10.0.0 and visgl/deck.gl#11907 + #11908. See `cases/README.md`.
+
 ## Data
 
 - Natural Earth 50m land and Antarctic ice shelves, south of 60 S (`data/land.json`, `data/shelves.json`). Public domain.

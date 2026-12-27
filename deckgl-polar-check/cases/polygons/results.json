@@ -1,0 +1,422 @@
+[
+ {
+  "case": "antarctica-ne110m",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "antarctica-ne110m",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ring-60s-no-pole-vertices",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ring-60s-no-pole-vertices",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ring-60s-no-pole-vertices",
+  "run": "deck-pr-clip-true",
+  "errors": [
+   "initialization of SolidPolygonLayer({id: 'case-polygons-fill'}): _geographicClip requires enclosedPole for a ring that encloses a pole"
+  ],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "cap-60s-360-steps",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "cap-60s-360-steps",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "band-60s-70s-360-steps",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "band-60s-70s-360-steps",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "sector-across-180-to-pole",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    1.3338601340296624e-10,
+    -1089179.4556261837,
+    0
+   ],
+   "metersPerPixel": 11238.795347440848,
+   "angle": 6.215007119251979e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "sector-across-180-to-pole",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    1.3338601340296624e-10,
+    -1089179.4556261837,
+    0
+   ],
+   "metersPerPixel": 11238.795347440848,
+   "angle": 6.215007119251979e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ross-sea-across-180",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    1.6023568381534369e-10,
+    -1308423.6526556555,
+    0
+   ],
+   "metersPerPixel": 8517.414147867106,
+   "angle": -5.467167372909161e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ross-sea-across-180",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    1.6023568381534369e-10,
+    -1308423.6526556555,
+    0
+   ],
+   "metersPerPixel": 8517.414147867106,
+   "angle": -5.467167372909161e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "annulus-60s-hole-70s",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "annulus-60s-hole-70s",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "annulus-60s-hole-70s",
+  "run": "deck-pr-clip-true",
+  "errors": [
+   "initialization of SolidPolygonLayer({id: 'case-polygons-fill'}): _geographicClip requires enclosedPole for a ring that encloses a pole"
+  ],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    3.8119130089289133e-10,
+    0
+   ],
+   "metersPerPixel": 20972.333688583924,
+   "angle": -9.623729645919375e-29,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "arctic-ring-70n",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    2.6873639878959786e-10,
+    -2.687363987895979e-10,
+    0
+   ],
+   "metersPerPixel": 20972.33368858394,
+   "angle": -1.1102230246261125e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "arctic-ring-70n",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    2.6873639878959786e-10,
+    -2.687363987895979e-10,
+    0
+   ],
+   "metersPerPixel": 20972.33368858394,
+   "angle": -1.1102230246261125e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "arctic-ring-70n",
+  "run": "deck-pr-clip-true",
+  "errors": [
+   "initialization of SolidPolygonLayer({id: 'case-polygons-fill'}): _geographicClip requires enclosedPole for a ring that encloses a pole"
+  ],
+  "warnings": [],
+  "frame": {
+   "center": [
+    2.6873639878959786e-10,
+    -2.687363987895979e-10,
+    0
+   ],
+   "metersPerPixel": 20972.33368858394,
+   "angle": -1.1102230246261125e-16,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ross-sea-equal-earth",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    -6473350.642326078,
+    0
+   ],
+   "metersPerPixel": 48181.77041657265,
+   "angle": 0,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "ross-sea-equal-earth",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    0,
+    -6473350.642326078,
+    0
+   ],
+   "metersPerPixel": 48181.77041657265,
+   "angle": 0,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "track-across-180",
+  "run": "deck-10.0.0",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    1.4680001399109242e-10,
+    -1198713.0827704796,
+    0
+   ],
+   "metersPerPixel": 6454.992863876866,
+   "angle": 1.8034926495180635e-15,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ },
+ {
+  "case": "track-across-180",
+  "run": "deck-pr",
+  "errors": [],
+  "warnings": [],
+  "frame": {
+   "center": [
+    1.4680001399109242e-10,
+    -1198713.0827704796,
+    0
+   ],
+   "metersPerPixel": 6454.992863876866,
+   "angle": 1.8034926495180635e-15,
+   "width": 600,
+   "height": 600
+  },
+  "timeout": false
+ }
+]
