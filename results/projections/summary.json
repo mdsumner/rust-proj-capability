@@ -1,7 +1,7 @@
 {
  "environment": {
   "schema_version": 1,
-  "generated": "2026-12-27T03:25:17+00:00",
+  "generated": "2026-12-28T03:27:51+00:00",
   "proj_version": "9.10.0",
   "proj_git_sha": "a74df40f2f3c17bfb0dccf9ee6d3d886bac76c2f",
   "pyproj_version": "3.8.0",
@@ -24,6 +24,7 @@
   "proj-core",
   "wbprojection",
   "terrio-crs",
+  "xeibe-reproject",
   "projicio",
   "projicio-wasm",
   "geodesy",
@@ -590,6 +591,24 @@
   },
   {
    "projection": "merc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -180,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "merc",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -788,6 +807,24 @@
    "fwd_extra": 0,
    "inv_max_deg": 0.0,
    "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "webmerc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -180,
+    0
+   ],
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -992,6 +1029,24 @@
   },
   {
    "projection": "tmerc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 119,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.7217499488499932e-14,
+   "inv_worst_at": [
+    127,
+    -70
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tmerc",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -1185,6 +1240,24 @@
    "inv_worst_at": [
     117,
     -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "etmerc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 119,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.7217499488499932e-14,
+   "inv_worst_at": [
+    127,
+    -70
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -1403,6 +1476,27 @@
   },
   {
    "projection": "utm",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.725290298461914e-09,
+   "fwd_worst_at": [
+    132,
+    -5
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    142,
+    -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "utm",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -1612,6 +1706,27 @@
    "inv_worst_at": [
     -140,
     60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "lcc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 70,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -90,
+    10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.4868995751603507e-14,
+   "inv_worst_at": [
+    -90,
+    20
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -1836,6 +1951,27 @@
   },
   {
    "projection": "aea",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 70,
+   "fwd_max_m": 2.9451005721170265e-09,
+   "fwd_worst_at": [
+    -140,
+    60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.263256414560601e-14,
+   "inv_worst_at": [
+    -80,
+    70
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aea",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -2006,6 +2142,27 @@
    "supported": false,
    "verdict": "unsupported",
    "error": "coordinate reference system: unsupported projection: PROJ +proj=leac is not supported by wbprojection"
+  },
+  {
+   "projection": "leac",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 143,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -10,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.526512829121202e-14,
+   "inv_worst_at": [
+    -40,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
   },
   {
    "projection": "leac",
@@ -2192,6 +2349,24 @@
    "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "gaps"
+  },
+  {
+   "projection": "stere-polar",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 222,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -180,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
   },
   {
    "projection": "stere-polar",
@@ -2382,6 +2557,27 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 5.684341886080802e-14,
+   "inv_worst_at": [
+    117,
+    -75
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "stere-oblique",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 72,
+   "fwd_max_m": 6.780130685568338e-09,
+   "fwd_worst_at": [
+    187,
+    -5
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.871645341554262e-14,
    "inv_worst_at": [
     117,
     -75
@@ -2593,6 +2789,24 @@
   },
   {
    "projection": "ups",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 185,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -120,
+    70
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "ups",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -2757,6 +2971,27 @@
    "inv_worst_at": [
     -10,
     50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "sterea",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 42,
+   "fwd_max_m": 6.99097997827008e-10,
+   "fwd_worst_at": [
+    0,
+    65
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    0,
+    60
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -2949,6 +3184,27 @@
    "projection": "somerc",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 48,
+   "fwd_max_m": 1.3969838619232178e-09,
+   "fwd_worst_at": [
+    10,
+    45
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.552713678800501e-14,
+   "inv_worst_at": [
+    5,
+    50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "somerc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 48,
    "fwd_max_m": 1.3969838619232178e-09,
@@ -3186,6 +3442,27 @@
   },
   {
    "projection": "laea",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 135,
+   "fwd_max_m": 9.599853366654507e-10,
+   "fwd_worst_at": [
+    -50,
+    50
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 4.376033993887938e-14,
+   "inv_worst_at": [
+    50,
+    80
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "laea",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -3411,6 +3688,24 @@
   },
   {
    "projection": "laea-polar",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 259,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    -180,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "laea-polar",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -3617,6 +3912,21 @@
   },
   {
    "projection": "moll",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "moll",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -3804,6 +4114,21 @@
   },
   {
    "projection": "wag4",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wag4",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -3943,6 +4268,21 @@
    "projection": "wag5",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "wag5",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 91,
    "fwd_max_m": 0.0,
@@ -4117,6 +4457,27 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 1.79655543182257e-10,
+   "inv_worst_at": [
+    155,
+    -81
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "geos",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 156,
+   "fwd_max_m": 1.9199706733309015e-09,
+   "fwd_worst_at": [
+    200,
+    69
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.3600443522910333e-11,
    "inv_worst_at": [
     155,
     -81
@@ -4324,6 +4685,24 @@
   },
   {
    "projection": "eqc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -180,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqc",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -4514,6 +4893,24 @@
   },
   {
    "projection": "aeqd",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 9.903089807584107e-14,
+   "inv_worst_at": [
+    -60,
+    30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -4696,6 +5093,24 @@
    "fwd_extra": 0,
    "inv_max_deg": 0.0,
    "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd-polar",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 175,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.5615920155022977e-14,
+   "inv_worst_at": [
+    -105,
+    0
+   ],
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -4897,6 +5312,27 @@
    "inv_worst_at": [
     11,
     44
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "krovak",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 9.93177455452163e-07,
+   "fwd_worst_at": [
+    5,
+    54
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.943421370918929e-12,
+   "inv_worst_at": [
+    5,
+    54
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -5108,6 +5544,24 @@
   },
   {
    "projection": "mill",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.725290298461914e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "mill",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -5295,6 +5749,24 @@
   },
   {
    "projection": "cea",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -180,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "cea",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -5462,6 +5934,27 @@
    "inv_max_deg": 4.0537634251127537e-13,
    "inv_worst_at": [
     -40,
+    80
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "poly",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 108,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -50,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.349602817888564e-13,
+   "inv_worst_at": [
+    -80,
     80
    ],
    "inv_missing": 0,
@@ -5656,6 +6149,27 @@
   },
   {
    "projection": "ortho",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -60,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.677343172524128e-13,
+   "inv_worst_at": [
+    90,
+    30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "ortho",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -5842,6 +6356,24 @@
   },
   {
    "projection": "gnom",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 259,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 7.105427357601002e-15,
+   "inv_worst_at": [
+    -120,
+    -50
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "gnom",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -5996,6 +6528,24 @@
    "fwd_extra": 0,
    "inv_max_deg": 0.0,
    "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "sinu",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -180,
+    0
+   ],
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -6178,6 +6728,27 @@
   },
   {
    "projection": "omerc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 1.3100765280601078e-09,
+   "fwd_worst_at": [
+    103,
+    8
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.220446049250313e-14,
+   "inv_worst_at": [
+    103,
+    4
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "omerc",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -6345,6 +6916,27 @@
    "projection": "tpers",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 2.8157109912596232e-09,
+   "fwd_worst_at": [
+    90,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.1596285254173066e-13,
+   "inv_worst_at": [
+    150,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tpers",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 91,
    "fwd_max_m": 2.8157109912596232e-09,
@@ -6543,6 +7135,27 @@
   },
   {
    "projection": "nsper",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.2927225399135965e-10,
+   "fwd_worst_at": [
+    -90,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.1316282072803006e-14,
+   "inv_worst_at": [
+    -150,
+    60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "nsper",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -6722,6 +7335,27 @@
   },
   {
    "projection": "cass",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 1.1641532182693481e-10,
+   "fwd_worst_at": [
+    137,
+    -35
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.4210854715202004e-14,
+   "inv_worst_at": [
+    142,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "cass",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -6895,6 +7529,27 @@
   },
   {
    "projection": "eqdc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 108,
+   "fwd_max_m": 9.313225746154785e-10,
+   "fwd_worst_at": [
+    -80,
+    0
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.6707670621871907e-14,
+   "inv_worst_at": [
+    -60,
+    20
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqdc",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -7048,6 +7703,21 @@
    "projection": "robin",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "robin",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 91,
    "fwd_max_m": 0.0,
@@ -7226,6 +7896,24 @@
    "fwd_missing": 0,
    "fwd_extra": 0,
    "inv_max_deg": 6.638399113967353e-06,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "close"
+  },
+  {
+   "projection": "eqearth",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 5.4637951052427525e-08,
    "inv_worst_at": [
     -180,
     -90
@@ -7431,6 +8119,27 @@
   },
   {
    "projection": "tmerc-sphere",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 63,
+   "fwd_max_m": 1.9893058914033534e-09,
+   "fwd_worst_at": [
+    137,
+    -10
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.7763568394002505e-14,
+   "inv_worst_at": [
+    137,
+    -10
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "tmerc-sphere",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -7623,6 +8332,27 @@
   },
   {
    "projection": "aeqd-far",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 325,
+   "fwd_max_m": 6.71586259354649e-08,
+   "fwd_worst_at": [
+    312,
+    30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.038873388460929e-14,
+   "inv_worst_at": [
+    297,
+    45
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aeqd-far",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -7789,6 +8519,27 @@
   },
   {
    "projection": "wintri",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3636543.3980102856,
+   "fwd_worst_at": [
+    -180,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 32.70422048691768,
+   "inv_worst_at": [
+    -180,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "off"
+  },
+  {
+   "projection": "wintri",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -7929,6 +8680,27 @@
   },
   {
    "projection": "aitoff",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.725290298461914e-09,
+   "fwd_worst_at": [
+    -150,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.842170943040401e-14,
+   "inv_worst_at": [
+    -120,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "aitoff",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -8057,6 +8829,27 @@
    "inv_worst_at": [
     -150,
     -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "hammer",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 2.08250058582033e-09,
+   "fwd_worst_at": [
+    -120,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 2.461392238570962e-14,
+   "inv_worst_at": [
+    -150,
+    -30
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -8203,6 +8996,27 @@
   },
   {
    "projection": "natearth",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 1.1368683772161603e-13,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "natearth",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -8324,6 +9138,27 @@
    "projection": "natearth2",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.079003701883655e-08,
+   "fwd_worst_at": [
+    -180,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 8.526512829121202e-13,
+   "inv_worst_at": [
+    -180,
+    -90
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "natearth2",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 91,
    "fwd_max_m": 3.079003701883655e-08,
@@ -8483,6 +9318,24 @@
   },
   {
    "projection": "eck4",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 4.656612873077393e-10,
+   "fwd_worst_at": [
+    -180,
+    -30
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eck4",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -8612,6 +9465,21 @@
     -150,
     0
    ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eck6",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -8759,6 +9627,24 @@
   },
   {
    "projection": "gall",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -120,
+    -90
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "gall",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -8868,6 +9754,27 @@
    "projection": "vandg",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 3.3579312967732447e-09,
+   "fwd_worst_at": [
+    -90,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 9.237055564881302e-14,
+   "inv_worst_at": [
+    0,
+    -60
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "vandg",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 91,
    "fwd_max_m": 3.3579312967732447e-09,
@@ -9047,6 +9954,27 @@
   },
   {
    "projection": "bonne",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 1.862645149230957e-09,
+   "fwd_worst_at": [
+    -180,
+    -60
+   ],
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.117430686147559e-14,
+   "inv_worst_at": [
+    -120,
+    0
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "bonne",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -9188,6 +10116,24 @@
    "inv_worst_at": [
     45,
     -30
+   ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "qsc",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 49,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 6.927791673660977e-14,
+   "inv_worst_at": [
+    15,
+    -15
    ],
    "inv_missing": 0,
    "verdict": "exact"
@@ -9341,6 +10287,21 @@
   },
   {
    "projection": "healpix",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "healpix",
    "engine": "projicio",
    "engine_version": "0.2.1",
    "supported": true,
@@ -9448,6 +10409,21 @@
     -150,
     90
    ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "igh",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -9573,6 +10549,21 @@
     -150,
     -30
    ],
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "times",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
    "inv_missing": 0,
    "verdict": "exact"
   },
@@ -9708,6 +10699,21 @@
    "projection": "eqc-sphere",
    "engine": "terrio-crs",
    "engine_version": "0.1.0 + fallback",
+   "supported": true,
+   "points": 91,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 0.0,
+   "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "eqc-sphere",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
    "supported": true,
    "points": 91,
    "fwd_max_m": 0.0,
@@ -9885,6 +10891,24 @@
    "fwd_extra": 0,
    "inv_max_deg": 0.0,
    "inv_worst_at": null,
+   "inv_missing": 0,
+   "verdict": "exact"
+  },
+  {
+   "projection": "merc-sphere",
+   "engine": "xeibe-reproject",
+   "engine_version": "0.3.0",
+   "supported": true,
+   "points": 171,
+   "fwd_max_m": 0.0,
+   "fwd_worst_at": null,
+   "fwd_missing": 0,
+   "fwd_extra": 0,
+   "inv_max_deg": 3.552713678800501e-15,
+   "inv_worst_at": [
+    -180,
+    -20
+   ],
    "inv_missing": 0,
    "verdict": "exact"
   },

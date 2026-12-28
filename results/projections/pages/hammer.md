@@ -24,6 +24,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | geographic: unsupported CRS semantics: PROJ geographic CRS definition uses unsupported PROJ parameter `+r`: custom ellipsoid parameters are not supported; use a supported +ellps value | | | | | | |
 | wbprojection | 0.3.3 | exact | <1 nm | [-120, 0] | 2.8e-14 deg | [-150, -60] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [-120, 0] | 2.8e-14 deg | [-150, -60] |  |  |  |
+| xeibe-reproject | 0.3.0 | exact | <1 nm | [-120, -60] | 2.5e-14 deg | [-150, -30] |  |  |  |
 | projicio | 0.2.1 | exact | <1 nm | [-120, -60] | 2.5e-14 deg | [-150, -30] |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-120, -60] | 2.5e-14 deg | [-150, -30] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'hammer' not found: hammer R=6371000 | | | | | | |

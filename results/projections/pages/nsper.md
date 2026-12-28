@@ -24,6 +24,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: nsper | | | | | | |
 | wbprojection | 0.3.3 | -- | unsupported projection: PROJ +proj=nsper is not supported by wbprojection | | | | | | |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [-90, 30] | 2.1e-14 deg | [-150, 60] |  |  |  |
+| xeibe-reproject | 0.3.0 | exact | <1 nm | [-90, 30] | 2.1e-14 deg | [-150, 60] |  |  |  |
 | projicio | 0.2.1 | exact | <1 nm | [-90, 30] | 2.1e-14 deg | [-150, 60] |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-90, 30] | 2.6e-14 deg | [-150, 60] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'nsper' not found: nsper ellps=WGS84 lat_0=40 lon_0=-100 h=3000000 | | | | | | |

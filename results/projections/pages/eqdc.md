@@ -24,6 +24,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | failed to parse CRS string: unsupported PROJ projection: eqdc | | | | | | |
 | wbprojection | 0.3.3 | -- | unsupported projection: PROJ +proj=eqdc is not supported by wbprojection | | | | | | |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [-80, 0] | 7.1e-15 deg | [-140, 40] |  |  |  |
+| xeibe-reproject | 0.3.0 | exact | <1 nm | [-80, 0] | 2.7e-14 deg | [-60, 20] |  |  |  |
 | projicio | 0.2.1 | exact | <1 nm | [-80, 0] | 0 |  |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-80, 0] | 1.4e-14 deg | [-100, 60] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'eqdc' not found: eqdc ellps=GRS80 lat_0=40 lon_0=-96 lat_1=20 lat_2=60 | | | | | | |

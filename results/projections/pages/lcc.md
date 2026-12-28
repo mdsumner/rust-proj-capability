@@ -24,6 +24,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | operation selection failed: no compatible registry operation found for source EPSG:0 target EPSG:0 | | | | | | |
 | wbprojection | 0.3.3 | exact | <1 nm | [-130, 20] | 1.8e-13 deg | [-60, 40] |  |  |  |
 | terrio-crs | 0.1.0 + fallback | exact | <1 nm | [-90, 10] | 1.4e-14 deg | [-140, 60] |  |  |  |
+| xeibe-reproject | 0.3.0 | exact | <1 nm | [-90, 10] | 2.5e-14 deg | [-90, 20] |  |  |  |
 | projicio | 0.2.1 | exact | <1 nm | [-90, 10] | 1.4e-14 deg | [-140, 60] |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-50, 10] | 2.8e-14 deg | [-60, 10] |  |  |  |
 | geodesy | 0.15.0 | exact | <1 nm | [-140, 10] | 8.1e-14 deg | [-140, 20] |  |  |  |

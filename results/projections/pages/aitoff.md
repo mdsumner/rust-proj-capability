@@ -24,6 +24,7 @@ Blue: the graticule as each engine draws it. Grey rings: PROJ's points. Red ring
 | proj-core | 0.12.0 | -- | geographic: unsupported CRS semantics: PROJ geographic CRS definition uses unsupported PROJ parameter `+r`: custom ellipsoid parameters are not supported; use a supported +ellps value | | | | | | |
 | wbprojection | 0.3.3 | gaps | <1 nm | [-60, -60] | 4.3e-12 deg | [90, -60] |  | 9 |  |
 | terrio-crs | 0.1.0 + fallback | gaps | <1 nm | [-60, -60] | 4.3e-12 deg | [90, -60] |  | 9 |  |
+| xeibe-reproject | 0.3.0 | exact | <1 nm | [-150, -60] | 2.8e-14 deg | [-120, 0] |  |  |  |
 | projicio | 0.2.1 | exact | 0 |  | 0 |  |  |  |  |
 | projicio-wasm | 0.2.1 | exact | <1 nm | [-120, -30] | 2.5e-14 deg | [-180, -30] |  |  |  |
 | geodesy | 0.15.0 | -- | Operator 'aitoff' not found: aitoff R=6371000 | | | | | | |

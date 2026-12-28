@@ -23,6 +23,7 @@ Concerns about PROJ itself, as opposed to the ports, found by the benchmark. Sig
 | suspected | [eqearth: PROJ's round trip at the poles is 6.6e-6 deg off](#eqearth-pole-roundtrip) | [eqearth](pages/eqearth.md) | 2026-10-21 | not sent to PROJ |
 | suspected | [World projections: inverse refuses points exactly on lon +-180 or at a pole](#edge-of-world-inverse) | [moll](pages/moll.md), [wag4](pages/wag4.md), [wag5](pages/wag5.md), [robin](pages/robin.md), [hammer](pages/hammer.md), [igh](pages/igh.md) | 2026-10-22 | not sent to PROJ |
 | confirmed | [moll: forward x at the poles is 112.5 m, not 0](#moll-pole-newton) | [moll](pages/moll.md) | 2026-10-21 | not sent to PROJ |
+| confirmed | [wintri: without lat_1, an operation uses acos(2/pi) and a CRS uses 0](#wintri-default-lat1-crs-route) | [wintri](pages/wintri.md) | 2026-11-05 | not sent to PROJ |
 | drafted | [ortho: ellipsoidal oblique inverse fails or lands wrong with k_0 != 1 or alpha != 0](#ortho-oblique-inverse-k0) | [ortho](pages/ortho.md) | 2026-10-17 | not sent to PROJ |
 | drafted | [ortho: ellipsoidal inverse fails at and next to a visible pole](#ortho-ellipsoidal-pole-inverse) | [ortho](pages/ortho.md) | 2026-10-22 | not sent to PROJ |
 | not-a-bug | [eqc: PROJ is ellipsoidal since 2026-01, the ports are spherical](#eqc-ellipsoidal) | [eqc](pages/eqc.md) | 2026-10-21 | [6a529ad4](https://github.com/OSGeo/PROJ/commit/6a529ad433d87742ba7163e94fa2fdf043432db1) |
@@ -68,6 +69,14 @@ This run: roundtrip on moll: 8 inverse failures; roundtrip on wag4: 10 inverse f
 At lon -180 lat -90, PROJ gives x = -112.5 m where the exact answer is 0 (every meridian meets at the pole). proj4rs, wbprojection, proj4js and math.gl all give 0. In `moll_s_forward()` the Newton step for the auxiliary angle divides by 1 + cos(theta), which goes to 0 at the pole, so convergence there is slow; the loop exits on its step-size test with theta still short of pi/2, and cos(theta) is not quite 0.
 
 This run: consensus on moll: proj4rs, wbprojection, proj4js agree with each other and differ from PROJ by up to 112.5 m forward, 3.6e-15 deg inverse.
+
+### wintri: without lat_1, an operation uses acos(2/pi) and a CRS uses 0
+
+<a id="wintri-default-lat1-crs-route"></a>Status: **confirmed**. Found 2026-11-05. PROJ: not sent to PROJ.
+
+`+proj=wintri +R=6371000` gives two answers in PROJ. Run as an operation (`Transformer.from_pipeline`, this suite's reference), lon -170 lat 0 gives x = -15468624.32; read as a CRS (`+type=crs`), it gives x = -18903137.53, and `to_proj4()` shows `+lat_1=0`. The two differ by up to 3637 km, at lon +-180 on the equator. With `+lat_1` given they agree. Cause: with no `lat_1`, `aitoff.cpp` uses cos(lat_1) = 2/pi (lat_1 about 50.46 deg), but the PROJ string parser in `iso19111/io.cpp` fills a missing parameter with 0 unless the projection has a special case there (krovak has one, wintri does not), so the CRS always carries an explicit 0. Reproduced with PROJ 9.5.1 and 9.8.1; the code is the same at a74df40f. terrio-crs and xeibe-reproject read the string as a CRS and match PROJ's CRS answer, which is why they agree with each other here. Reported by Tomasz Taras in [#13](https://github.com/mdsumner/rust-proj-capability/pull/13).
+
+This run: consensus on wintri: terrio-crs, xeibe-reproject agree with each other and differ from PROJ by up to 3.637e+06 m forward, 33 deg inverse.
 
 ### ortho: ellipsoidal oblique inverse fails or lands wrong with k_0 != 1 or alpha != 0
 
