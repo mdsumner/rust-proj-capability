@@ -1,8 +1,8 @@
 {
  "environment": {
-  "generated": "2026-12-28T03:28:55+00:00",
-  "proj_head": "a74df40f2f3c17bfb0dccf9ee6d3d886bac76c2f",
-  "proj_date": "2026-12-26",
+  "generated": "2026-12-29T03:34:04+00:00",
+  "proj_head": "150a9441203a02d7fce0cf2b104323baf2813289",
+  "proj_date": "2026-12-28",
   "proj4rs_head": "e50d7033b2997eb2ffaf129b1908ae676a856f4d",
   "proj4rs_date": "2026-12-18",
   "since": "180 days ago"
@@ -94,11 +94,6 @@
      "sha": "52e114e714992059be5d247639601a175e50e303",
      "date": "2026-07-03",
      "subject": "Addressing review feedback from Charles Karney"
-    },
-    {
-     "sha": "aaa58914ea052b7fd8a5e1c0e89f42007b737613",
-     "date": "2026-07-01",
-     "subject": "Closed-form Aitoff implementation, docs, and sources"
     }
    ]
   },
@@ -1668,11 +1663,6 @@
      "sha": "52e114e714992059be5d247639601a175e50e303",
      "date": "2026-07-03",
      "subject": "Addressing review feedback from Charles Karney"
-    },
-    {
-     "sha": "aaa58914ea052b7fd8a5e1c0e89f42007b737613",
-     "date": "2026-07-01",
-     "subject": "Closed-form Aitoff implementation, docs, and sources"
     }
    ]
   }
