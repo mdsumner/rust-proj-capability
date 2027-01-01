@@ -46,7 +46,37 @@
    "projections": ["wintri"],
    "signals": {"wintri": ["consensus"]},
    "found": "2026-11-05",
-   "detail": "`+proj=wintri +R=6371000` gives two answers in PROJ. Run as an operation (`Transformer.from_pipeline`, this suite's reference), lon -170 lat 0 gives x = -15468624.32; read as a CRS (`+type=crs`), it gives x = -18903137.53, and `to_proj4()` shows `+lat_1=0`. The two differ by up to 3637 km, at lon +-180 on the equator. With `+lat_1` given they agree. Cause: with no `lat_1`, `aitoff.cpp` uses cos(lat_1) = 2/pi (lat_1 about 50.46 deg), but the PROJ string parser in `iso19111/io.cpp` fills a missing parameter with 0 unless the projection has a special case there (krovak has one, wintri does not), so the CRS always carries an explicit 0. Reproduced with PROJ 9.5.1 and 9.8.1; the code is the same at a74df40f. terrio-crs and xeibe-reproject read the string as a CRS and match PROJ's CRS answer, which is why they agree with each other here. Reported by Tomasz Taras in [#13](https://github.com/mdsumner/rust-proj-capability/pull/13).",
+   "detail": "`+proj=wintri +R=6371000` gives two answers in PROJ. Run as an operation (`Transformer.from_pipeline`, this suite's reference), lon -170 lat 0 gives x = -15468624.32; read as a CRS (`+type=crs`), it gives x = -18903137.53, and `to_proj4()` shows `+lat_1=0`. The two differ by up to 3637 km, at lon +-180 on the equator. With `+lat_1` given they agree. Cause: with no `lat_1`, `aitoff.cpp` uses cos(lat_1) = 2/pi (lat_1 about 50.46 deg), but the PROJ string parser in `iso19111/io.cpp`, working from the `paramsWink2` mapping in `parammappings.cpp`, fills a missing parameter with 0 unless the projection has a special case there (krovak has one, wintri does not), so the CRS always carries an explicit 0. Reproduced with PROJ 9.5.1, 9.8.1, 9.9.0 and master 3fe83f7. With only `+R` given, no other projection in `proj -l` differs between the two routes at (30, 50). terrio-crs and xeibe-reproject read the string as a CRS and match PROJ's CRS answer, which is why they agree with each other here. Reported by Tomasz Taras in [#13](https://github.com/mdsumner/rust-proj-capability/pull/13).",
+   "proj_links": []
+  },
+  {
+   "id": "interrupted-south-pole-inverse",
+   "title": "igh, igh_o, imoll, imoll_o: inverse refuses the south pole",
+   "status": "confirmed",
+   "projections": ["igh", "igh_o", "imoll", "imoll_o"],
+   "signals": {"igh": ["roundtrip"]},
+   "found": "2027-01-01",
+   "detail": "The inverse tests `xy.y < -y90 + EPSLN` where `-y90 - EPSLN` is meant, so the south pole itself is refused; the north pole test is right, and moll returns both. Reproduced with PROJ 9.9.0 and master 3fe83f7. With the sign changed in a local build all four return the pole, and igh's inverse failures in this suite drop from 15 to 4. Only igh is in this suite. Raised by Tomasz Taras in [#19](https://github.com/mdsumner/rust-proj-capability/issues/19).",
+   "proj_links": []
+  },
+  {
+   "id": "bipc-missing-tangent",
+   "title": "bipc: forward is wrong where the two cones meet, by up to 351 km",
+   "status": "confirmed",
+   "projections": ["bipc"],
+   "signals": {},
+   "found": "2027-01-01",
+   "detail": "`bipc.cpp` computes `(t + pow(al, n)) / T` in the forward; the inverse has `pow(tan(...), n)` in the same place. `+proj=bipc +ns +R=6370997` forward then inverse of (-80, 10) gives (-78.417, 11.574). On a 1 deg grid (lon -110 to -41, lat -10 to 59), 2039 of 4900 points come back more than 1 m off, 351 km at worst; with `tan` added in a local build, none do. Reproduced with PROJ 9.9.0 and master 3fe83f7. Not in this suite. Raised by Tomasz Taras in [#19](https://github.com/mdsumner/rust-proj-capability/issues/19).",
+   "proj_links": []
+  },
+  {
+   "id": "s2-far-side",
+   "title": "s2: forward accepts points on the far side of a face",
+   "status": "confirmed",
+   "projections": ["s2"],
+   "signals": {},
+   "found": "2027-01-01",
+   "detail": "With `+proj=s2 +lat_0=0 +lon_0=0 +ellps=WGS84`, (10, 20) and its antipode (-170, -20) both give (0.6183, 0.7248), with no error. `s2_forward()` calls `ValidFaceXYZtoUV()`, which does not check the side; the checked `FaceXYZtoUV()` in the same file is not used there. With it, in a local build, the antipode is refused and points on neighbouring faces are unchanged. Reproduced with PROJ 9.9.0 and master 3fe83f7. Not in this suite. Raised by Tomasz Taras in [#19](https://github.com/mdsumner/rust-proj-capability/issues/19).",
    "proj_links": []
   },
   {
@@ -66,7 +96,7 @@
    "projections": ["moll", "wag4", "wag5", "robin", "hammer", "igh"],
    "signals": {"moll": ["roundtrip"], "wag4": ["roundtrip"], "wag5": ["roundtrip"], "robin": ["roundtrip"], "hammer": ["roundtrip"], "igh": ["roundtrip"]},
    "found": "2026-10-22",
-   "detail": "Every inverse failure in these is on the outline of the map: lon +-180, or a pole that the projection draws as a point or a line. One step inside (lon 179.9999999 for wag4) inverts correctly. Most likely deliberate range checks that reject the boundary itself; still to check whether that is intended.",
+   "detail": "Every inverse failure in these is on the outline of the map: lon +-180, or a pole that the projection draws as a point or a line. One step inside (lon 179.9999999 for wag4) inverts correctly. Most likely deliberate range checks that reject the boundary itself; still to check whether that is intended. Not so for igh: 11 of its 15 failures are a sign typo at the south pole ([own entry](#interrupted-south-pole-inverse)); the other 4, at lon +-180 at the poles, belong here.",
    "proj_links": []
   },
   {

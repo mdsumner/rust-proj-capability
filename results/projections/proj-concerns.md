@@ -24,6 +24,9 @@ Concerns about PROJ itself, as opposed to the ports, found by the benchmark. Sig
 | suspected | [World projections: inverse refuses points exactly on lon +-180 or at a pole](#edge-of-world-inverse) | [moll](pages/moll.md), [wag4](pages/wag4.md), [wag5](pages/wag5.md), [robin](pages/robin.md), [hammer](pages/hammer.md), [igh](pages/igh.md) | 2026-10-22 | not sent to PROJ |
 | confirmed | [moll: forward x at the poles is 112.5 m, not 0](#moll-pole-newton) | [moll](pages/moll.md) | 2026-10-21 | not sent to PROJ |
 | confirmed | [wintri: without lat_1, an operation uses acos(2/pi) and a CRS uses 0](#wintri-default-lat1-crs-route) | [wintri](pages/wintri.md) | 2026-11-05 | not sent to PROJ |
+| confirmed | [igh, igh_o, imoll, imoll_o: inverse refuses the south pole](#interrupted-south-pole-inverse) | [igh](pages/igh.md), igh_o, imoll, imoll_o | 2027-01-01 | not sent to PROJ |
+| confirmed | [bipc: forward is wrong where the two cones meet, by up to 351 km](#bipc-missing-tangent) | bipc | 2027-01-01 | not sent to PROJ |
+| confirmed | [s2: forward accepts points on the far side of a face](#s2-far-side) | s2 | 2027-01-01 | not sent to PROJ |
 | drafted | [ortho: ellipsoidal oblique inverse fails or lands wrong with k_0 != 1 or alpha != 0](#ortho-oblique-inverse-k0) | [ortho](pages/ortho.md) | 2026-10-17 | not sent to PROJ |
 | drafted | [ortho: ellipsoidal inverse fails at and next to a visible pole](#ortho-ellipsoidal-pole-inverse) | [ortho](pages/ortho.md) | 2026-10-22 | not sent to PROJ |
 | not-a-bug | [eqc: PROJ is ellipsoidal since 2026-01, the ports are spherical](#eqc-ellipsoidal) | [eqc](pages/eqc.md) | 2026-10-21 | [6a529ad4](https://github.com/OSGeo/PROJ/commit/6a529ad433d87742ba7163e94fa2fdf043432db1) |
@@ -58,7 +61,7 @@ This run: roundtrip on eqearth: worst 6.6e-06 deg at [-180, -90].
 
 <a id="edge-of-world-inverse"></a>Status: **suspected**. Found 2026-10-22. PROJ: not sent to PROJ.
 
-Every inverse failure in these is on the outline of the map: lon +-180, or a pole that the projection draws as a point or a line. One step inside (lon 179.9999999 for wag4) inverts correctly. Most likely deliberate range checks that reject the boundary itself; still to check whether that is intended.
+Every inverse failure in these is on the outline of the map: lon +-180, or a pole that the projection draws as a point or a line. One step inside (lon 179.9999999 for wag4) inverts correctly. Most likely deliberate range checks that reject the boundary itself; still to check whether that is intended. Not so for igh: 11 of its 15 failures are a sign typo at the south pole ([own entry](#interrupted-south-pole-inverse)); the other 4, at lon +-180 at the poles, belong here.
 
 This run: roundtrip on moll: 8 inverse failures; roundtrip on wag4: 10 inverse failures, worst 8.5e-07 deg at [-180, -90]; roundtrip on wag5: 14 inverse failures; roundtrip on robin: 4 inverse failures; roundtrip on hammer: 36 inverse failures; roundtrip on igh: 15 inverse failures.
 
@@ -74,9 +77,29 @@ This run: consensus on moll: proj4rs, wbprojection, proj4js agree with each othe
 
 <a id="wintri-default-lat1-crs-route"></a>Status: **confirmed**. Found 2026-11-05. PROJ: not sent to PROJ.
 
-`+proj=wintri +R=6371000` gives two answers in PROJ. Run as an operation (`Transformer.from_pipeline`, this suite's reference), lon -170 lat 0 gives x = -15468624.32; read as a CRS (`+type=crs`), it gives x = -18903137.53, and `to_proj4()` shows `+lat_1=0`. The two differ by up to 3637 km, at lon +-180 on the equator. With `+lat_1` given they agree. Cause: with no `lat_1`, `aitoff.cpp` uses cos(lat_1) = 2/pi (lat_1 about 50.46 deg), but the PROJ string parser in `iso19111/io.cpp` fills a missing parameter with 0 unless the projection has a special case there (krovak has one, wintri does not), so the CRS always carries an explicit 0. Reproduced with PROJ 9.5.1 and 9.8.1; the code is the same at a74df40f. terrio-crs and xeibe-reproject read the string as a CRS and match PROJ's CRS answer, which is why they agree with each other here. Reported by Tomasz Taras in [#13](https://github.com/mdsumner/rust-proj-capability/pull/13).
+`+proj=wintri +R=6371000` gives two answers in PROJ. Run as an operation (`Transformer.from_pipeline`, this suite's reference), lon -170 lat 0 gives x = -15468624.32; read as a CRS (`+type=crs`), it gives x = -18903137.53, and `to_proj4()` shows `+lat_1=0`. The two differ by up to 3637 km, at lon +-180 on the equator. With `+lat_1` given they agree. Cause: with no `lat_1`, `aitoff.cpp` uses cos(lat_1) = 2/pi (lat_1 about 50.46 deg), but the PROJ string parser in `iso19111/io.cpp`, working from the `paramsWink2` mapping in `parammappings.cpp`, fills a missing parameter with 0 unless the projection has a special case there (krovak has one, wintri does not), so the CRS always carries an explicit 0. Reproduced with PROJ 9.5.1, 9.8.1, 9.9.0 and master 3fe83f7. With only `+R` given, no other projection in `proj -l` differs between the two routes at (30, 50). terrio-crs and xeibe-reproject read the string as a CRS and match PROJ's CRS answer, which is why they agree with each other here. Reported by Tomasz Taras in [#13](https://github.com/mdsumner/rust-proj-capability/pull/13).
 
 This run: consensus on wintri: terrio-crs, xeibe-reproject agree with each other and differ from PROJ by up to 3.637e+06 m forward, 33 deg inverse.
+
+### igh, igh_o, imoll, imoll_o: inverse refuses the south pole
+
+<a id="interrupted-south-pole-inverse"></a>Status: **confirmed**. Found 2027-01-01. PROJ: not sent to PROJ.
+
+The inverse tests `xy.y < -y90 + EPSLN` where `-y90 - EPSLN` is meant, so the south pole itself is refused; the north pole test is right, and moll returns both. Reproduced with PROJ 9.9.0 and master 3fe83f7. With the sign changed in a local build all four return the pole, and igh's inverse failures in this suite drop from 15 to 4. Only igh is in this suite. Raised by Tomasz Taras in [#19](https://github.com/mdsumner/rust-proj-capability/issues/19).
+
+This run: roundtrip on igh: 15 inverse failures.
+
+### bipc: forward is wrong where the two cones meet, by up to 351 km
+
+<a id="bipc-missing-tangent"></a>Status: **confirmed**. Found 2027-01-01. PROJ: not sent to PROJ.
+
+`bipc.cpp` computes `(t + pow(al, n)) / T` in the forward; the inverse has `pow(tan(...), n)` in the same place. `+proj=bipc +ns +R=6370997` forward then inverse of (-80, 10) gives (-78.417, 11.574). On a 1 deg grid (lon -110 to -41, lat -10 to 59), 2039 of 4900 points come back more than 1 m off, 351 km at worst; with `tan` added in a local build, none do. Reproduced with PROJ 9.9.0 and master 3fe83f7. Not in this suite. Raised by Tomasz Taras in [#19](https://github.com/mdsumner/rust-proj-capability/issues/19).
+
+### s2: forward accepts points on the far side of a face
+
+<a id="s2-far-side"></a>Status: **confirmed**. Found 2027-01-01. PROJ: not sent to PROJ.
+
+With `+proj=s2 +lat_0=0 +lon_0=0 +ellps=WGS84`, (10, 20) and its antipode (-170, -20) both give (0.6183, 0.7248), with no error. `s2_forward()` calls `ValidFaceXYZtoUV()`, which does not check the side; the checked `FaceXYZtoUV()` in the same file is not used there. With it, in a local build, the antipode is refused and points on neighbouring faces are unchanged. Reproduced with PROJ 9.9.0 and master 3fe83f7. Not in this suite. Raised by Tomasz Taras in [#19](https://github.com/mdsumner/rust-proj-capability/issues/19).
 
 ### ortho: ellipsoidal oblique inverse fails or lands wrong with k_0 != 1 or alpha != 0
 

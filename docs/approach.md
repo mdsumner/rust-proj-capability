@@ -23,7 +23,9 @@ layers.
 | 3. Spikes | a throwaway branch that pre-develops a move proj4rs is likely to make later, to surface big issues early | occasionally | no, deleted once the findings are written up |
 
 Everything that leaves this repository (a PR, an issue, a mailing list
-note) is written and filed by a person. Fetching, building, running and
+note) is written and filed by a person. Nothing is reported to PROJ from here:
+concerns about PROJ are recorded in this repository, and what to report is
+tracked in [osgeo-upstream](https://github.com/mdsumner/osgeo-upstream). Fetching, building, running and
 regenerating pages is automated.
 
 ## Decision: proj4rs stays the model
