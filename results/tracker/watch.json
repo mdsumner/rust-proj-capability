@@ -1,8 +1,8 @@
 {
  "environment": {
-  "generated": "2026-12-31T03:26:57+00:00",
-  "proj_head": "4670a245077f8005f6eca24cd171e791f1f1c650",
-  "proj_date": "2026-12-29",
+  "generated": "2027-01-01T03:28:07+00:00",
+  "proj_head": "7b06f3597eb222500b7df5dae544586206f5c893",
+  "proj_date": "2027-01-01",
   "proj4rs_head": "e50d7033b2997eb2ffaf129b1908ae676a856f4d",
   "proj4rs_date": "2026-12-18",
   "since": "180 days ago"
@@ -84,18 +84,7 @@
    "suite": [
     "aitoff"
    ],
-   "proj_commits": [
-    {
-     "sha": "5d871512e33b300478abe352a8496f3184ac15ef",
-     "date": "2026-07-03",
-     "subject": "switch back to hypot for forward"
-    },
-    {
-     "sha": "52e114e714992059be5d247639601a175e50e303",
-     "date": "2026-07-03",
-     "subject": "Addressing review feedback from Charles Karney"
-    }
-   ]
+   "proj_commits": []
   },
   {
    "name": "alsk",
@@ -1653,18 +1642,7 @@
    "suite": [
     "wintri"
    ],
-   "proj_commits": [
-    {
-     "sha": "5d871512e33b300478abe352a8496f3184ac15ef",
-     "date": "2026-07-03",
-     "subject": "switch back to hypot for forward"
-    },
-    {
-     "sha": "52e114e714992059be5d247639601a175e50e303",
-     "date": "2026-07-03",
-     "subject": "Addressing review feedback from Charles Karney"
-    }
-   ]
+   "proj_commits": []
   }
  ]
 }
